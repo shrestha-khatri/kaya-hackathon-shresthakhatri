@@ -48,7 +48,8 @@ The benchmark is synthetic: real bids are messier, and that is why anything unce
 ## Quick start (about 2 minutes, Python 3.10+)
 
 ```bash
-git clone <this repo> && cd bidproof
+git clone https://github.com/shrestha-khatri/kaya-hackathon-shresthakhatri.git
+cd kaya-hackathon-shresthakhatri
 pip install -r requirements.txt
 cp .env.example .env          # Windows: copy .env.example .env
                               # then add GEMINI_API_KEY (free at https://aistudio.google.com), or choose another provider
