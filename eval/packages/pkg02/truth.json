@@ -1,0 +1,81 @@
+{
+  "package": "pkg02",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 65,
+    "ampacity": 4000,
+    "warranty_months": 24,
+    "training_hours": 8,
+    "need_by": "2027-08-29",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_cedarline.pdf",
+      "vendor": "Cedarline Switchgear Co. (fictional)",
+      "total": 436500,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 12000,
+        "startup_commissioning": 11500,
+        "field_testing": 10400,
+        "spare_parts": 6200
+      },
+      "issues": {
+        "warranty": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 436500.0
+    },
+    {
+      "doc_id": "bid_ashgrove.pdf",
+      "vendor": "Ashgrove Switchgear Co. (fictional)",
+      "total": 498400,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "excluded",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 12400,
+        "startup_commissioning": 15000,
+        "spare_parts": 6400
+      },
+      "issues": {
+        "warranty": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 508800.0
+    },
+    {
+      "doc_id": "bid_larchmont.pdf",
+      "vendor": "Larchmont Electric Supply (fictional)",
+      "total": 416000,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "included",
+        "training": "included",
+        "spare_parts": "silent"
+      },
+      "prices": {
+        "freight": 11900,
+        "startup_commissioning": 11000
+      },
+      "issues": {
+        "bus_material": "deviates"
+      },
+      "schedule": "on_time",
+      "leveled_total": 422300.0
+    }
+  ]
+}

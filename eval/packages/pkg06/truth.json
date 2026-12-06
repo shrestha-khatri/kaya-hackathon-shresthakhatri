@@ -1,0 +1,75 @@
+{
+  "package": "pkg06",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 85,
+    "ampacity": 4000,
+    "warranty_months": 36,
+    "training_hours": 4,
+    "need_by": "2027-06-06",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_hartwell.pdf",
+      "vendor": "Hartwell Switchgear Co. (fictional)",
+      "total": 413700,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "included",
+        "field_testing": "priced",
+        "training": "silent",
+        "spare_parts": "silent"
+      },
+      "prices": {
+        "freight": 10700,
+        "field_testing": 10800
+      },
+      "issues": {
+        "short_circuit_rating": "conflict"
+      },
+      "schedule": "on_time",
+      "leveled_total": 419500.0
+    },
+    {
+      "doc_id": "bid_birchfield.pdf",
+      "vendor": "Birchfield Electrical Distributors (fictional)",
+      "total": 440100,
+      "scope": {
+        "freight": "silent",
+        "startup_commissioning": "priced",
+        "field_testing": "silent",
+        "training": "excluded",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "startup_commissioning": 17800,
+        "spare_parts": 5800
+      },
+      "issues": {},
+      "schedule": "on_time",
+      "leveled_total": 460600.0
+    },
+    {
+      "doc_id": "bid_cedarline.pdf",
+      "vendor": "Cedarline Electrical Distributors (fictional)",
+      "total": 440900,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "silent",
+        "spare_parts": "silent"
+      },
+      "prices": {
+        "freight": 8500,
+        "startup_commissioning": 14700,
+        "field_testing": 11000
+      },
+      "issues": {},
+      "schedule": "late",
+      "leveled_total": 446700.0
+    }
+  ]
+}

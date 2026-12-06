@@ -1,0 +1,3436 @@
+{
+  "package": "LOW-VOLTAGE SWITCHBOARDS",
+  "need_by": "2027-06-10",
+  "spec": {
+    "doc_id": "spec_26_24_13.pdf",
+    "package_name": "LOW-VOLTAGE SWITCHBOARDS",
+    "need_by_date": "2027-06-10",
+    "need_by_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+      "verification": "exact",
+      "match_score": 1.0
+    },
+    "submittal_days": 28,
+    "submittal_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+      "verification": "fuzzy",
+      "match_score": 0.97
+    },
+    "requirements": [
+      {
+        "id": "R01",
+        "category": "commercial",
+        "parameter": "freight_terms",
+        "requirement": "Pricing shall be FOB jobsite with freight included.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "freight",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R02",
+        "category": "warranty",
+        "parameter": "warranty_months",
+        "requirement": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+        "comparator": ">=",
+        "value": 24.0,
+        "unit": "months",
+        "scope_category": null,
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R03",
+        "category": "electrical_rating",
+        "parameter": "system_voltage",
+        "requirement": "System voltage shall be 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+        "comparator": "=",
+        "value": 480.0,
+        "unit": "V",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R04",
+        "category": "electrical_rating",
+        "parameter": "main_bus_ampacity",
+        "requirement": "Main bus ampacity shall be 4000 A.",
+        "comparator": "=",
+        "value": 4000.0,
+        "unit": "A",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R05",
+        "category": "electrical_rating",
+        "parameter": "short_circuit_rating",
+        "requirement": "Short-circuit rating shall be fully rated, not less than 85 kA symmetrical at 480 V.",
+        "comparator": ">=",
+        "value": 85.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R06",
+        "category": "standards_listing",
+        "parameter": "ul_listing",
+        "requirement": "Switchboards shall be listed to UL 891 and so labeled.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R07",
+        "category": "construction",
+        "parameter": "bus_material",
+        "requirement": "Bus bars shall be copper, silver-plated, and aluminum bus is not acceptable.",
+        "comparator": "=",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R08",
+        "category": "construction",
+        "parameter": "enclosure_type",
+        "requirement": "Enclosure shall be NEMA 1, front accessible.",
+        "comparator": "=",
+        "value": 1.0,
+        "unit": "NEMA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R09",
+        "category": "features",
+        "parameter": "main_breaker_trip_unit",
+        "requirement": "Main breaker shall have an electronic trip unit with LSIG functions.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R10",
+        "category": "features",
+        "parameter": "arc_energy_reduction",
+        "requirement": "Arc energy reduction maintenance switch shall be in accordance with NEC 240.87.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R11",
+        "category": "features",
+        "parameter": "surge_protective_device_rating",
+        "requirement": "Integral surge protective device shall be rated 200 kA per phase.",
+        "comparator": "=",
+        "value": 200.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R12",
+        "category": "services",
+        "parameter": "startup_commissioning",
+        "requirement": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "startup_commissioning",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R13",
+        "category": "services",
+        "parameter": "field_acceptance_testing",
+        "requirement": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "field_testing",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R14",
+        "category": "services",
+        "parameter": "on_site_training_hours",
+        "requirement": "Supplier shall provide 8 hours of on-site owner training.",
+        "comparator": "=",
+        "value": 8.0,
+        "unit": "hours",
+        "scope_category": "training",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 8 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R15",
+        "category": "services",
+        "parameter": "spare_trip_units",
+        "requirement": "Supplier shall furnish one spare trip unit of each type and size.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "spare_parts",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      }
+    ],
+    "dropped_claims": []
+  },
+  "bids": [
+    {
+      "doc_id": "bid_kestrel.pdf",
+      "vendor": "Kestrel Electric Supply",
+      "total_price": 411800.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_kestrel.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $411,800",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Kestrel Electric Mfg. KES-Line switchboards, catalog KE61-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "status": "priced",
+          "amount": 368500.0,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $368,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 10100.0,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $10,100",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "priced",
+          "amount": 17900.0,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $17,900",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field acceptance testing per ANSI/NETA ATS",
+          "status": "priced",
+          "amount": 10700.0,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $10,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts per specification",
+          "status": "priced",
+          "amount": 4600.0,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $4,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "training",
+          "description": "Training by others.",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Training by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 24 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 45 days from the date of this proposal.",
+          "days": 45,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 45 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": 30,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 40.0,
+        "max_weeks": 40.0,
+        "basis": "after_submittal_approval",
+        "evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 40 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Kestrel Electric Mfg.",
+          "model": "KE61-SB-5000",
+          "description": "Kestrel Electric Mfg. KES-Line switchboards, catalog KE61-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Kestrel Electric Mfg. KES-Line switchboards, catalog KE61-SB-5000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA symmetrical",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_oakhurst.pdf",
+      "vendor": "Oakhurst Power Systems (fictional)",
+      "total_price": 407300.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_oakhurst.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $407,300",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Oakhurst Electric Mfg. OAK-Line switchboards, catalog OA12-SB-5000",
+          "status": "priced",
+          "amount": 390300.0,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $390,300",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field acceptance testing per ANSI/NETA ATS",
+          "status": "priced",
+          "amount": 9700.0,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $9,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "training",
+          "description": "Owner training: 8 hours on site",
+          "status": "included",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 8 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts per specification",
+          "status": "priced",
+          "amount": 7300.0,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $7,300",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "freight to jobsite by others",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Prices are FOB factory; freight to jobsite by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 24 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 45 days from the date of this proposal.",
+          "days": 45,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 45 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 29.0,
+        "max_weeks": 29.0,
+        "basis": "after_submittal_approval",
+        "evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 29 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Oakhurst Electric Mfg.",
+          "model": "OA12-SB-5000",
+          "description": "OAK-Line switchboards, catalog OA12-SB-5000, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Oakhurst Electric Mfg. OAK-Line switchboards, catalog OA12-SB-5000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_pinecrest.pdf",
+      "vendor": "Pinecrest Switchgear Co. (fictional)",
+      "total_price": 414900.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_pinecrest.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $414,900",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Pinecrest Electric Mfg. PIN-Line switchboards, catalog PI35-SB-4000",
+          "status": "priced",
+          "amount": 397400.0,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $397,400",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 12300.0,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $12,300",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "training",
+          "description": "Owner training: 8 hours on site",
+          "status": "included",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 8 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts per specification",
+          "status": "priced",
+          "amount": 5200.0,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $5,200",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Commissioning and start-up by others",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Commissioning and start-up by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field testing is excluded from this proposal",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Field testing is excluded from this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 24 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 45 days from the date of this proposal.",
+          "days": 45,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 45 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": 30,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 21.0,
+        "max_weeks": 27.0,
+        "basis": "after_submittal_approval",
+        "evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 21-27 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Pinecrest Electric Mfg.",
+          "model": "PI35-SB-4000",
+          "description": "PIN-Line switchboards, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Pinecrest Electric Mfg. PIN-Line switchboards, catalog PI35-SB-4000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA symmetrical",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    }
+  ],
+  "compliance": {
+    "bid_kestrel.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight quoted as a separate line item ($10,100) not included in equipment pricing",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $10,100",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Pricing requires freight to be FOB jobsite with freight included; the bid lists freight separately and adds it to the lump sum.",
+        "checks": [
+          "bid scope line shows freight is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months warranty",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Manufacturer warranty is offered as 24 months from substantial completion, meeting the 24 months requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Kestrel Electric Mfg. KES-Line switchboards, catalog KE61-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "The KES-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "System voltage matches 480Y/277 V.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states the offered equipment is for '480Y/277 V' and the datasheet confirms the system voltage.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Kestrel Electric Mfg. KES-Line switchboards, catalog KE61-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Main bus ampacity is offered at 4000 A, complying with the requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal explicitly states '4000 A main bus'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "conflict",
+        "offered": "50 kA symmetrical",
+        "bid_value": 85.0,
+        "datasheet_value": 50.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 50 kA symmetrical at 480 VAC.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "The bid claims 85 kA, but the manufacturer datasheet for catalog KE61-SB-5000 states a short-circuit withstand rating of only 50 kA.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states 85 kA symmetrical, but the datasheet for the same catalog number specifies 50 kA symmetrical at 480 VAC.",
+        "confidence": 0.92,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "The KES-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Datasheet confirms the switchboard is UL 891 listed.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states that the switchboard is a 'UL 891 listed switchboard'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Bus material is copper, silver-plated as required.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Both the proposal and datasheet state that the bus is 'copper, silver-plated'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "The KES-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Enclosure is NEMA 1 and front accessible.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Both the proposal and datasheet specify 'Enclosure: NEMA 1' and front-accessible.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker_trip_unit",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic LSIG trip unit",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Main breaker has an electronic trip unit with LSIG functions.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states 'Main breaker with electronic LSIG trip unit'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Arc energy reduction maintenance switch is included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal confirms the inclusion of an 'arc energy reduction maintenance switch'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "explanation": "Integral surge protective device is rated 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states 'Integral SPD 200 kA per phase'.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: $17,900",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Start-up and commissioning is included in the bid pricing structure.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "complies",
+        "offered": "Field acceptance testing per ANSI/NETA ATS",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Field acceptance testing per ANSI/NETA ATS: $10,700",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Field acceptance testing per ANSI/NETA ATS is included in the bid pricing structure.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "on_site_training_hours",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Training by others (excluded)",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 8 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "- Training by others.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The specification requires 8 hours of on-site owner training, but the bid explicitly clarifies that training is by others (excluded).",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Under clarifications and exclusions, the bid states 'Training by others', meaning the supplier does not provide the training.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "complies",
+        "offered": "Spare parts per specification",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts per specification: $4,600",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Spare parts per specification (which includes spare trip units) are included in the bid pricing.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      }
+    ],
+    "bid_oakhurst.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "deviates",
+        "offered": "FOB factory; freight to jobsite by others",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Prices are FOB factory; freight to jobsite by others.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid states prices are FOB factory with freight by others, which deviates from the requirement for FOB jobsite with freight included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states that prices are FOB factory and freight is by others, which does not meet the requirement of freight included.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid offers a 24-month warranty, satisfying the requirement of not less than 24 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "The OAK-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm the system voltage is 480Y/277 V.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm the switchboard is for 480Y/277 V systems.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid explicitly offers a 4000 A main bus, which complies with the requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states a 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "conflict",
+        "offered": "Bid claims 85 kA; datasheet shows 42 kA",
+        "bid_value": 85.0,
+        "datasheet_value": 42.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid claims an 85 kA short-circuit rating, but the manufacturer datasheet for catalog OA12-SB-5000 states the short-circuit withstand rating is 42 kA symmetrical at 480 VAC.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal claims 85 kA symmetrical while the datasheet states 42 kA symmetrical at 480 VAC.",
+        "confidence": 0.97,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "The OAK-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Datasheet confirms the switchboard is listed to UL 891.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states it is a UL 891 listed switchboard.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Both proposal and datasheet specify copper, silver-plated bus bars.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Both bid and datasheet confirm NEMA 1 enclosure and front accessibility.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded",
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The enclosure is specified as NEMA 1.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker_trip_unit",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic trip unit with LSIG",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm electronic trip unit with LSIG functions.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states the main breaker has an electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm the inclusion of an arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal includes an arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm an integral surge protective device rated 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The integral SPD is rated 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions manufacturer start-up and commissioning by a factory-trained service engineer.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents do not mention startup and commissioning by a factory-trained service engineer.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "complies",
+        "offered": "Field acceptance testing per ANSI/NETA ATS included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Field acceptance testing per ANSI/NETA ATS: $9,700",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid includes field acceptance testing per ANSI/NETA ATS as a priced line item within the total.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "on_site_training_hours",
+        "critical": false,
+        "status": "complies",
+        "offered": "8 hours",
+        "bid_value": 8.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 8 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Owner training: 8 hours on site, included",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid explicitly offers 8 hours of on-site owner training.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "complies",
+        "offered": "Spare parts per specification: $7,300",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts per specification: $7,300",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid includes a lump sum price for 'Spare parts per specification' but does not explicitly itemize whether it specifically furnishes one spare trip unit of each type and size.",
+        "checks": [
+          "bid scope line shows spare_parts is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      }
+    ],
+    "bid_pinecrest.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight charged separately as $12,300",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $12,300",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The specification requires pricing to be FOB jobsite with freight included. The bid lists freight as a separate line item of $12,300.",
+        "checks": [
+          "bid scope line shows freight is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months warranty",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly offers a 24-month warranty from the date of substantial completion, matching the requirement of not less than 24 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "catalog PI35-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "The PIN-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and the datasheet confirm the system voltage is 480Y/277 V.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm 480Y/277 V system voltage.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "catalog PI35-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The quoted model specifies a 4000 A main bus, which meets the requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "85 kA symmetrical short-circuit rating",
+        "bid_value": 85.0,
+        "datasheet_value": 150.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 150 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid states an 85 kA symmetrical rating (fully rated >= 85 kA).",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states a short-circuit rating of 85 kA symmetrical.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "The PIN-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The datasheet confirms the switchboard is UL 891 listed.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states the switchboard is a UL 891 listed switchboard.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated bus bars",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states the bus is copper, silver-plated.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Both the bid and datasheet confirm NEMA 1 enclosure and front accessibility.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded",
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states the enclosure is NEMA 1.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker_trip_unit",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic LSIG trip unit",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid confirms an electronic LSIG trip unit is included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid specifies a main breaker with electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid confirms the inclusion of an arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid includes an arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase integral SPD",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm an integral SPD rated at 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states integral SPD is 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Commissioning and start-up by others",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "- Commissioning and start-up by others.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The specification requires manufacturer start-up and commissioning, but the bid explicitly states 'Commissioning and start-up by others.'",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states commissioning and start-up are by others.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Field testing is excluded",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "- Field testing is excluded from this proposal.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The specification requires field acceptance testing, but the bid explicitly excludes field testing.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states field testing is excluded from the proposal.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "on_site_training_hours",
+        "critical": false,
+        "status": "complies",
+        "offered": "8 hours on site owner training",
+        "bid_value": 8.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 8 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Owner training: 8 hours on site, included",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes 8 hours of on-site owner training.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "complies",
+        "offered": "Spare parts per specification included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts per specification: $5,200",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes spare parts as requested by the specification.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      }
+    ]
+  },
+  "leveling": [
+    {
+      "vendor": "Kestrel Electric Supply",
+      "doc_id": "bid_kestrel.pdf",
+      "quoted_total": 411800.0,
+      "plugs_total": 0.0,
+      "leveled_total": 411800.0,
+      "leveled_low": 411800.0,
+      "leveled_high": null,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "priced",
+          "amount": 10700.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $10,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 10100.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $10,100",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "priced",
+          "amount": 4600.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $4,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "priced",
+          "amount": 17900.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $17,900",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_kestrel.pdf",
+            "locator": "p.1",
+            "quote": "Training by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [
+        "training"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "vendor": "Oakhurst Power Systems (fictional)",
+      "doc_id": "bid_oakhurst.pdf",
+      "quoted_total": 407300.0,
+      "plugs_total": 29100.0,
+      "leveled_total": 436400.0,
+      "leveled_low": 435300.0,
+      "leveled_high": 437500.0,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "priced",
+          "amount": 9700.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $9,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "freight",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 11200.0,
+          "plug_low": 10100.0,
+          "plug_high": 12300.0,
+          "plug_basis": "median of Kestrel Electric Supply $10,100, Pinecrest Switchgear Co. (fictional) $12,300",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $10,100",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_pinecrest.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $12,300",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Prices are FOB factory; freight to jobsite by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "priced",
+          "amount": 7300.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $7,300",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 17900.0,
+          "plug_low": 17900.0,
+          "plug_high": 17900.0,
+          "plug_basis": "median of Kestrel Electric Supply $17,900",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Manufacturer start-up and commissioning: $17,900",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "training",
+          "status": "included",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_oakhurst.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 8 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        }
+      ],
+      "unpriced_gaps": [],
+      "confidence": 0.7
+    },
+    {
+      "vendor": "Pinecrest Switchgear Co. (fictional)",
+      "doc_id": "bid_pinecrest.pdf",
+      "quoted_total": 414900.0,
+      "plugs_total": 28100.0,
+      "leveled_total": 443000.0,
+      "leveled_low": 442500.0,
+      "leveled_high": 443500.0,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 10200.0,
+          "plug_low": 9700.0,
+          "plug_high": 10700.0,
+          "plug_basis": "median of Kestrel Electric Supply $10,700, Oakhurst Power Systems (fictional) $9,700",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Field acceptance testing per ANSI/NETA ATS: $10,700",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_oakhurst.pdf",
+              "locator": "p.1",
+              "quote": "Field acceptance testing per ANSI/NETA ATS: $9,700",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Field testing is excluded from this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 12300.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $12,300",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "priced",
+          "amount": 5200.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $5,200",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 17900.0,
+          "plug_low": 17900.0,
+          "plug_high": 17900.0,
+          "plug_basis": "median of Kestrel Electric Supply $17,900",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Manufacturer start-up and commissioning: $17,900",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Commissioning and start-up by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "training",
+          "status": "included",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_pinecrest.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 8 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        }
+      ],
+      "unpriced_gaps": [],
+      "confidence": 0.85
+    }
+  ],
+  "delivery": {
+    "bid_kestrel.pdf": {
+      "vendor": "Kestrel Electric Supply",
+      "need_by": "2027-06-10",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-10-19",
+      "latest_delivery": "2027-10-19",
+      "float_days_best": -131,
+      "float_days_worst": -131,
+      "status": "late",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Lead time starts after submittal approval: +28 days per spec",
+        "Vendor quoted a single lead time, not a range - real-world slip is not modelled"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_kestrel.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 40 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+          "verification": "fuzzy",
+          "match_score": 0.97
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_oakhurst.pdf": {
+      "vendor": "Oakhurst Power Systems (fictional)",
+      "need_by": "2027-06-10",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-08-03",
+      "latest_delivery": "2027-08-03",
+      "float_days_best": -54,
+      "float_days_worst": -54,
+      "status": "late",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Lead time starts after submittal approval: +28 days per spec",
+        "Vendor quoted a single lead time, not a range - real-world slip is not modelled"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_oakhurst.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 29 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+          "verification": "fuzzy",
+          "match_score": 0.97
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_pinecrest.pdf": {
+      "vendor": "Pinecrest Switchgear Co. (fictional)",
+      "need_by": "2027-06-10",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-06-08",
+      "latest_delivery": "2027-07-20",
+      "float_days_best": 2,
+      "float_days_worst": -40,
+      "status": "at_risk",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Lead time starts after submittal approval: +28 days per spec"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_pinecrest.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 21-27 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+          "verification": "fuzzy",
+          "match_score": 0.97
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    }
+  },
+  "clarifications": [
+    {
+      "vendor": "Kestrel Electric Supply",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Kestrel Electric Supply",
+      "body": "Dear Kestrel Electric Supply team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 50 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n2. Your proposal excludes owner training (bid_kestrel.pdf p.1: \"Training by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 8 hours of on-site owner training.\"). Please provide a price to include it.\n3. Your quoted lead time (bid_kestrel.pdf p.1: \"Lead time: 40 weeks after approval of submittals.\") puts delivery between 2027-10-19 and 2027-10-19, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "R05",
+          "question": "Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 50 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: 85 kA symmetrical.",
+              "verification": "relocated",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit withstand rating: 50 kA symmetrical at 480 VAC.",
+              "verification": "relocated",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal excludes owner training (bid_kestrel.pdf p.1: \"Training by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 8 hours of on-site owner training.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Training by others.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_kestrel.pdf p.1: \"Lead time: 40 weeks after approval of submittals.\") puts delivery between 2027-10-19 and 2027-10-19, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_kestrel.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 40 weeks after approval of submittals.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+              "verification": "fuzzy",
+              "match_score": 0.97
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Oakhurst Power Systems (fictional)",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Oakhurst Power Systems (fictional)",
+      "body": "Dear Oakhurst Power Systems (fictional) team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n2. Your proposal excludes freight to jobsite (bid_oakhurst.pdf p.1: \"Prices are FOB factory; freight to jobsite by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please provide a price to include it.\n3. Your proposal does not mention manufacturer start-up and commissioning. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please confirm it is included, or provide a price.\n4. Your quoted lead time (bid_oakhurst.pdf p.1: \"Lead time: 29 weeks after approval of submittals.\") puts delivery between 2027-08-03 and 2027-08-03, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "R05",
+          "question": "Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_oakhurst.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: 85 kA symmetrical.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_oakhurst.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:freight",
+          "question": "Your proposal excludes freight to jobsite (bid_oakhurst.pdf p.1: \"Prices are FOB factory; freight to jobsite by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_oakhurst.pdf",
+              "locator": "p.1",
+              "quote": "Prices are FOB factory; freight to jobsite by others.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:startup_commissioning",
+          "question": "Your proposal does not mention manufacturer start-up and commissioning. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_oakhurst.pdf p.1: \"Lead time: 29 weeks after approval of submittals.\") puts delivery between 2027-08-03 and 2027-08-03, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_oakhurst.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 29 weeks after approval of submittals.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+              "verification": "fuzzy",
+              "match_score": 0.97
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Pinecrest Switchgear Co. (fictional)",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Pinecrest Switchgear Co. (fictional)",
+      "body": "Dear Pinecrest Switchgear Co. (fictional) team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal excludes field acceptance testing (bid_pinecrest.pdf p.1: \"Field testing is excluded from this proposal.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please provide a price to include it.\n2. Your proposal excludes manufacturer start-up and commissioning (bid_pinecrest.pdf p.1: \"Commissioning and start-up by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please provide a price to include it.\n3. Your quoted lead time (bid_pinecrest.pdf p.1: \"Lead time: 21-27 weeks after approval of submittals.\") puts delivery between 2027-06-08 and 2027-07-20, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "scope:field_testing",
+          "question": "Your proposal excludes field acceptance testing (bid_pinecrest.pdf p.1: \"Field testing is excluded from this proposal.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_pinecrest.pdf",
+              "locator": "p.1",
+              "quote": "Field testing is excluded from this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:startup_commissioning",
+          "question": "Your proposal excludes manufacturer start-up and commissioning (bid_pinecrest.pdf p.1: \"Commissioning and start-up by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_pinecrest.pdf",
+              "locator": "p.1",
+              "quote": "Commissioning and start-up by others.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_pinecrest.pdf p.1: \"Lead time: 21-27 weeks after approval of submittals.\") puts delivery between 2027-06-08 and 2027-07-20, against a required on-site date of 2027-06-10. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than June 10, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_pinecrest.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 21-27 weeks after approval of submittals.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Submit shop drawings and product data within 14 days after award. Engineer review period is 14 days.",
+              "verification": "fuzzy",
+              "match_score": 0.97
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    }
+  ],
+  "award": {
+    "decision": "human_decision_required",
+    "recommended_vendor": "Pinecrest Switchgear Co. (fictional)",
+    "ranking": [
+      {
+        "vendor": "Pinecrest Switchgear Co. (fictional)",
+        "quoted_total": 414900.0,
+        "leveled_total": 443000.0,
+        "critical_issues": [],
+        "schedule_status": "at_risk",
+        "eligible": true
+      },
+      {
+        "vendor": "Kestrel Electric Supply",
+        "quoted_total": 411800.0,
+        "leveled_total": 411800.0,
+        "critical_issues": [
+          "R05 short_circuit_rating: conflict",
+          "delivery late: 2027-10-19..2027-10-19 vs need-by 2027-06-10"
+        ],
+        "schedule_status": "late",
+        "eligible": false
+      },
+      {
+        "vendor": "Oakhurst Power Systems (fictional)",
+        "quoted_total": 407300.0,
+        "leveled_total": 436400.0,
+        "critical_issues": [
+          "R05 short_circuit_rating: conflict",
+          "delivery late: 2027-08-03..2027-08-03 vs need-by 2027-06-10"
+        ],
+        "schedule_status": "late",
+        "eligible": false
+      }
+    ],
+    "reasons": [
+      "Pinecrest Switchgear Co. (fictional): lowest leveled cost ($443,000) among bids with no confirmed critical issue; delivery at_risk",
+      "Oakhurst Power Systems (fictional) has the lowest quoted price ($407,300) but is $436,400 once excluded scope is added back and has critical issues: R05 short_circuit_rating: conflict; delivery late: 2027-08-03..2027-08-03 vs need-by 2027-06-10",
+      "Kestrel Electric Supply not eligible: R05 short_circuit_rating: conflict; delivery late: 2027-10-19..2027-10-19 vs need-by 2027-06-10",
+      "Pinecrest Switchgear Co. (fictional) delivery is at_risk"
+    ],
+    "confidence": 0.65,
+    "needs_human_review": true
+  },
+  "trust": {
+    "claims_dropped_unverifiable_quote": 0,
+    "human_review_items": 0,
+    "human_review_threshold": 0.7
+  },
+  "run": {
+    "llm_calls": 10,
+    "cache_hits": 0,
+    "input_tokens": 18398,
+    "output_tokens": 16140,
+    "est_cost_usd": 0.0459,
+    "llm_seconds": 55.9,
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "calls": [
+      {
+        "agent": "spec_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1097,
+        "output_tokens": 1940,
+        "seconds": 3.84,
+        "est_cost_usd": 0.00518,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1123,
+        "output_tokens": 1418,
+        "seconds": 6.1,
+        "est_cost_usd": 0.00388,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1128,
+        "output_tokens": 1322,
+        "seconds": 7.3,
+        "est_cost_usd": 0.00364,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1122,
+        "output_tokens": 1362,
+        "seconds": 8.93,
+        "est_cost_usd": 0.00374,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2268,
+        "output_tokens": 2755,
+        "seconds": 6.08,
+        "est_cost_usd": 0.00757,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2276,
+        "output_tokens": 2597,
+        "seconds": 7.64,
+        "est_cost_usd": 0.00718,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2266,
+        "output_tokens": 2668,
+        "seconds": 8.92,
+        "est_cost_usd": 0.00735,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2346,
+        "output_tokens": 651,
+        "seconds": 2.46,
+        "est_cost_usd": 0.00233,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2360,
+        "output_tokens": 725,
+        "seconds": 2.28,
+        "est_cost_usd": 0.00252,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2412,
+        "output_tokens": 702,
+        "seconds": 2.38,
+        "est_cost_usd": 0.00248,
+        "cached": false
+      }
+    ],
+    "wall_seconds": 220.8
+  }
+}

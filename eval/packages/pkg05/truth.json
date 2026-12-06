@@ -1,0 +1,78 @@
+{
+  "package": "pkg05",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 100,
+    "ampacity": 4000,
+    "warranty_months": 24,
+    "training_hours": 16,
+    "need_by": "2027-09-23",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_glenrock.pdf",
+      "vendor": "Glenrock Power Equipment (fictional)",
+      "total": 394900,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "excluded",
+        "field_testing": "silent",
+        "training": "excluded",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 9500,
+        "spare_parts": 4100
+      },
+      "issues": {},
+      "schedule": "on_time",
+      "leveled_total": 421350.0
+    },
+    {
+      "doc_id": "bid_northcote.pdf",
+      "vendor": "Northcote Power Systems (fictional)",
+      "total": 438100,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 11500,
+        "startup_commissioning": 16800,
+        "field_testing": 10700,
+        "spare_parts": 3500
+      },
+      "issues": {
+        "bus_material": "deviates",
+        "training_hours": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 438100.0
+    },
+    {
+      "doc_id": "bid_hartwell.pdf",
+      "vendor": "Hartwell Power Equipment (fictional)",
+      "total": 439300,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "excluded",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 7500,
+        "field_testing": 8600,
+        "spare_parts": 3700
+      },
+      "issues": {},
+      "schedule": "on_time",
+      "leveled_total": 456100.0
+    }
+  ]
+}

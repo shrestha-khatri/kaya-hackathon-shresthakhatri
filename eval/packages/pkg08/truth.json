@@ -1,0 +1,78 @@
+{
+  "package": "pkg08",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 85,
+    "ampacity": 4000,
+    "warranty_months": 24,
+    "training_hours": 8,
+    "need_by": "2027-06-10",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_pinecrest.pdf",
+      "vendor": "Pinecrest Switchgear Co. (fictional)",
+      "total": 414900,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "excluded",
+        "field_testing": "excluded",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 12300,
+        "spare_parts": 5200
+      },
+      "issues": {},
+      "schedule": "at_risk",
+      "leveled_total": 443000.0
+    },
+    {
+      "doc_id": "bid_oakhurst.pdf",
+      "vendor": "Oakhurst Power Systems (fictional)",
+      "total": 407300,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "silent",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "field_testing": 9700,
+        "spare_parts": 7300
+      },
+      "issues": {
+        "short_circuit_rating": "conflict"
+      },
+      "schedule": "late",
+      "leveled_total": 436400.0
+    },
+    {
+      "doc_id": "bid_kestrel.pdf",
+      "vendor": "Kestrel Electric Supply (fictional)",
+      "total": 411800,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "excluded",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 10100,
+        "startup_commissioning": 17900,
+        "field_testing": 10700,
+        "spare_parts": 4600
+      },
+      "issues": {
+        "short_circuit_rating": "conflict"
+      },
+      "schedule": "late",
+      "leveled_total": 411800.0
+    }
+  ]
+}

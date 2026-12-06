@@ -1,0 +1,3379 @@
+{
+  "package": "LOW-VOLTAGE SWITCHBOARDS",
+  "need_by": "2027-08-23",
+  "spec": {
+    "doc_id": "spec_26_24_13.pdf",
+    "package_name": "LOW-VOLTAGE SWITCHBOARDS",
+    "need_by_date": "2027-08-23",
+    "need_by_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+      "verification": "exact",
+      "match_score": 1.0
+    },
+    "submittal_days": 28,
+    "submittal_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Submit shop drawings and product data within 14 days after award.\nB. Engineer review period is 14 days.",
+      "verification": "exact",
+      "match_score": 1.0
+    },
+    "requirements": [
+      {
+        "id": "R01",
+        "category": "commercial",
+        "parameter": "freight_terms",
+        "requirement": "Pricing shall be FOB jobsite with freight included.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "freight",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R02",
+        "category": "warranty",
+        "parameter": "warranty_months",
+        "requirement": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+        "comparator": ">=",
+        "value": 24.0,
+        "unit": "months",
+        "scope_category": null,
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R03",
+        "category": "electrical_rating",
+        "parameter": "system_voltage",
+        "requirement": "System voltage shall be 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+        "comparator": "=",
+        "value": 480.0,
+        "unit": "V",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R04",
+        "category": "electrical_rating",
+        "parameter": "main_bus_ampacity",
+        "requirement": "Main bus ampacity shall be 4000 A.",
+        "comparator": "=",
+        "value": 4000.0,
+        "unit": "A",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R05",
+        "category": "electrical_rating",
+        "parameter": "short_circuit_rating",
+        "requirement": "Short-circuit rating shall be fully rated, not less than 85 kA symmetrical at 480 V.",
+        "comparator": ">=",
+        "value": 85.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R06",
+        "category": "standards_listing",
+        "parameter": "ul_listing",
+        "requirement": "Switchboards shall be listed to UL 891 and so labeled.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R07",
+        "category": "construction",
+        "parameter": "bus_material",
+        "requirement": "Bus bars shall be copper, silver-plated, and aluminum bus is not acceptable.",
+        "comparator": "=",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R08",
+        "category": "construction",
+        "parameter": "enclosure_type",
+        "requirement": "Enclosure shall be NEMA 1, front accessible.",
+        "comparator": "=",
+        "value": 1.0,
+        "unit": "NEMA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R09",
+        "category": "features",
+        "parameter": "main_breaker",
+        "requirement": "Main breaker shall have an electronic trip unit with LSIG functions.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R10",
+        "category": "features",
+        "parameter": "arc_energy_reduction",
+        "requirement": "Arc energy reduction maintenance switch shall be in accordance with NEC 240.87.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R11",
+        "category": "features",
+        "parameter": "surge_protective_device",
+        "requirement": "Integral surge protective device shall be rated 200 kA per phase.",
+        "comparator": "=",
+        "value": 200.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R12",
+        "category": "services",
+        "parameter": "startup_commissioning",
+        "requirement": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "startup_commissioning",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R13",
+        "category": "services",
+        "parameter": "field_testing",
+        "requirement": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+        "comparator": "includes",
+        "value": null,
+        "unit": null,
+        "scope_category": "field_testing",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R14",
+        "category": "services",
+        "parameter": "training",
+        "requirement": "Supplier shall provide 16 hours of on-site owner training.",
+        "comparator": "=",
+        "value": 16.0,
+        "unit": "hours",
+        "scope_category": "training",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 16 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R15",
+        "category": "services",
+        "parameter": "spare_parts",
+        "requirement": "Supplier shall furnish one spare trip unit of each type and size.",
+        "comparator": "includes",
+        "value": 1.0,
+        "unit": "spare",
+        "scope_category": "spare_parts",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      }
+    ],
+    "dropped_claims": []
+  },
+  "bids": [
+    {
+      "doc_id": "bid_dunmore.pdf",
+      "vendor": "Dunmore Electric Supply",
+      "total_price": 365500.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_dunmore.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $365,500",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Dunmore Electric Mfg. DUN-Line switchboards, catalog DU90-SB-5000",
+          "status": "priced",
+          "amount": 365500.0,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $365,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight is not included. Equipment is quoted FOB shipping point.",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Freight is not included. Equipment is quoted FOB shipping point.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field testing is excluded from this proposal.",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Field testing is excluded from this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts are excluded.",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts are excluded.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 15 days from the date of this proposal.",
+          "days": 15,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 15 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "warranty",
+          "text": "Warranty: 24 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 43.0,
+        "max_weeks": 49.0,
+        "basis": "ARO",
+        "evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 43-49 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Dunmore Electric Mfg.",
+          "model": "DU90-SB-5000",
+          "description": "DUN-Line switchboards, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Dunmore Electric Mfg. DUN-Line switchboards, catalog DU90-SB-5000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA symmetrical",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_glenrock.pdf",
+      "vendor": "Glenrock Electric Supply (fictional)",
+      "total_price": 416500.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_glenrock.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $416,500",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Glenrock Electric Mfg. GLE-Line switchboards, catalog GL85-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "status": "priced",
+          "amount": 379600.0,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $379,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 12200.0,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $12,200",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "priced",
+          "amount": 15800.0,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $15,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts per specification",
+          "status": "priced",
+          "amount": 8900.0,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $8,900",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 24 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 30 days from the date of this proposal.",
+          "days": 30,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 30 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": 30,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 43.0,
+        "max_weeks": 47.0,
+        "basis": "after_submittal_approval",
+        "evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 43-47 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Glenrock Electric Mfg.",
+          "model": "GL85-SB-4000",
+          "description": "GLE-Line switchboards, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Glenrock Electric Mfg. GLE-Line switchboards, catalog GL85-SB-4000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "tin-plated aluminum",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Bus: tin-plated aluminum.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_ivydale.pdf",
+      "vendor": "Ivydale Electrical Distributors",
+      "total_price": 487700.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_ivydale.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $487,700",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Ivydale Electric Mfg. IVY-Line switchboards, catalog IV12-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "status": "priced",
+          "amount": 455600.0,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $455,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 13500.0,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $13,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "priced",
+          "amount": 18600.0,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $18,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field acceptance testing per ANSI/NETA ATS",
+          "status": "included",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "training",
+          "description": "Owner training: 16 hours on site",
+          "status": "included",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 16 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts are excluded.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 15 days from the date of this proposal.",
+          "days": 15,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 15 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "escalation",
+          "text": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 33.0,
+        "max_weeks": 33.0,
+        "basis": "ARO",
+        "evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 33 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Ivydale Electric Mfg.",
+          "model": "IVY-Line switchboards, catalog IV12-SB-4000",
+          "description": "Two (2) Ivydale Electric Mfg. IVY-Line switchboards, catalog IV12-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Ivydale Electric Mfg. IVY-Line switchboards, catalog IV12-SB-4000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "tin-plated aluminum",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Bus: tin-plated aluminum.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "24 months",
+          "value": 24.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 24 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    }
+  ],
+  "compliance": {
+    "bid_dunmore.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "deviates",
+        "offered": "FOB shipping point, freight not included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Freight is not included. Equipment is quoted FOB shipping point.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid states that freight is not included and is quoted FOB shipping point, which violates the requirement for FOB jobsite with freight included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal explicitly states that freight is not included and equipment is quoted FOB shipping point.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly offers a 24-month warranty from the date of substantial completion.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire, 60 Hz (Systems rating confirmed)",
+        "bid_value": 480.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Dunmore Electric Mfg. DUN-Line switchboards, catalog DU90-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "The DUN-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and datasheet confirm the 480Y/277 V system voltage.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Both the bid and datasheet confirm the switchboard is designed for 480Y/277 V systems.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Dunmore Electric Mfg. DUN-Line switchboards, catalog DU90-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid offers a 4000 A main bus, which meets the 4000 A requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The equipment is offered with a 4000 A main bus as stated in the bid.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "85 kA symmetrical",
+        "bid_value": 85.0,
+        "datasheet_value": 150.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 150 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid offers an 85 kA symmetrical short-circuit rating, meeting the minimum 85 kA requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states a short-circuit rating of 85 kA symmetrical.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "The DUN-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The matching datasheet confirms the switchboards are UL 891 listed.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet confirms the switchboard is UL 891 listed.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet state the bus material is copper, silver-plated.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Both bid and datasheet confirm a NEMA 1, front-accessible enclosure.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded",
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm the enclosure is NEMA 1.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic LSIG trip unit",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid confirms an electronic LSIG trip unit on the main breaker.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The equipment includes a main breaker with an electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid includes an arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The equipment includes an arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet state an integral surge protective device rated 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The equipment includes an integral SPD rated 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions start-up and commissioning services.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid documents make no mention of startup and commissioning.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_testing",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Field testing excluded",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Field testing is excluded from this proposal.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly states that field testing is excluded.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states that field testing is excluded.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 16 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions owner training hours.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid documents make no mention of training.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_parts",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Spare parts excluded",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts are excluded.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly states that spare parts are excluded.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states that spare parts are excluded.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      }
+    ],
+    "bid_glenrock.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight charged separately as $12,200",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $12,200",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Requirement asks for pricing to be FOB jobsite with freight included. The bid lists freight as a separate line item of $12,200 added to the equipment cost.",
+        "checks": [
+          "bid scope line shows freight is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months warranty",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly states a 24-month warranty from substantial completion, which meets the requirement of not less than 24 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire, 60 Hz (implied by 480Y/277 V)",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Glenrock Electric Mfg. GLE-Line switchboards, catalog GL85-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "The GLE-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and the datasheet confirm the system voltage is 480Y/277 V.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents explicitly mention 480Y/277 V systems for the switchboard.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Glenrock Electric Mfg. GLE-Line switchboards, catalog GL85-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid offers a 4000 A main bus, matching the requirement exactly.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents state a 4000 A main bus.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "conflict",
+        "offered": "85 kA in bid, 42 kA in datasheet",
+        "bid_value": 85.0,
+        "datasheet_value": 42.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid claims an 85 kA short-circuit rating, but the manufacturer datasheet for model GL85-SB-4000 shows a short-circuit withstand rating of only 42 kA symmetrical at 480 VAC, which fails the 85 kA minimum requirement.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid proposal states 'Short-circuit rating: 85 kA symmetrical.', while the manufacturer datasheet states 'Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.'",
+        "confidence": 0.92,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "The GLE-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The matching datasheet confirms the switchboard is listed to UL 891.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents state the switchboard is UL 891 listed.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "conflict",
+        "offered": "Tin-plated aluminum bus",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Bus: tin-plated aluminum.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: aluminum, tin-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The specification requires copper, silver-plated bus bars and explicitly states aluminum bus is not acceptable. Both the bid and datasheet quote aluminum bus.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet state the bus is tin-plated aluminum, contradicting the requirement for copper.",
+        "confidence": 0.92,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Both the bid and datasheet confirm NEMA 1 enclosure and front accessibility.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded",
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents state the enclosure is NEMA 1.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic trip unit with LSIG functions",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid states the main breaker has an electronic LSIG trip unit, complying with the requirement.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents include a main breaker with an electronic LSIG trip unit.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid includes the arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents include an arc energy reduction maintenance switch.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase integral SPD",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and datasheet specify an integral surge protective device rated 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The documents state the integral SPD is rated 200 kA per phase.",
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: $15,800",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes manufacturer start-up and commissioning.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_testing",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions field acceptance testing per ANSI/NETA ATS.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid text does not mention field acceptance testing per ANSI/NETA ATS.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 16 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions providing 16 hours of on-site owner training.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid text does not mention 16 hours of on-site owner training.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_parts",
+        "critical": false,
+        "status": "complies",
+        "offered": "Spare parts per specification included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts per specification: $8,900",
+          "verification": "relocated",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes spare parts per the specification.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.85,
+        "needs_human_review": false
+      }
+    ],
+    "bid_ivydale.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "freight_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight quoted as a separate line item of $13,500, not FOB jobsite with freight included in equipment price.",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $13,500",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid prices freight separately as $13,500 rather than including it in the equipment pricing.",
+        "checks": [
+          "bid scope line shows freight is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "24 months warranty",
+        "bid_value": 24.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 24 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly states a 24-month manufacturer warranty from substantial completion, complying with the requirement.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V system",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Ivydale Electric Mfg. IVY-Line switchboards, catalog IV12-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "The IVY-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm 480Y/277 V system voltage.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet both confirm the switchboard is for 480Y/277 V systems.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Ivydale Electric Mfg. IVY-Line switchboards, catalog IV12-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid specifies 4000 A main bus matching the catalog number.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states a 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "85 kA symmetrical short-circuit rating",
+        "bid_value": 85.0,
+        "datasheet_value": 150.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 150 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid states 85 kA, which meets the requirement of not less than 85 kA.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid explicitly states a short-circuit rating of 85 kA symmetrical.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "ul_listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "The IVY-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The manufacturer datasheet confirms UL 891 listing.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states the switchboard is UL 891 listed.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "conflict",
+        "offered": "tin-plated aluminum bus",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Bus: tin-plated aluminum.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: aluminum, tin-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Specification requires copper bus and explicitly states aluminum is not acceptable. Both the bid and datasheet offer tin-plated aluminum.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet both specify aluminum, tin-plated bus bars, contradicting the copper requirement.",
+        "confidence": 0.97,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "The IVY-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm NEMA 1 front accessible enclosure.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm NEMA 1 enclosure and front accessibility.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "electronic trip unit with LSIG functions",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1. Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid and datasheet confirm an electronic trip unit with LSIG functions.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states the main breaker has an electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "arc energy reduction maintenance switch",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid includes the arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid confirms the inclusion of an arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "integral surge protective device rated 200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm an integral SPD rated 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states integral SPD 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "startup_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: $18,600",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes manufacturer start-up and commissioning.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_testing",
+        "critical": false,
+        "status": "complies",
+        "offered": "Field acceptance testing per ANSI/NETA ATS",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Field acceptance testing per ANSI/NETA ATS: included",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes field acceptance testing per ANSI/NETA ATS.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training",
+        "critical": false,
+        "status": "complies",
+        "offered": "16 hours on site training",
+        "bid_value": 16.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 16 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Owner training: 16 hours on site, included",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes 16 hours of on-site owner training.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_parts",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Spare parts are excluded",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "- Spare parts are excluded.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly excludes spare parts, deviating from the requirement to furnish one spare trip unit of each type and size.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid explicitly lists spare parts as excluded under clarifications and exclusions.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      }
+    ]
+  },
+  "leveling": [
+    {
+      "vendor": "Dunmore Electric Supply",
+      "doc_id": "bid_dunmore.pdf",
+      "quoted_total": 365500.0,
+      "plugs_total": 38950.0,
+      "leveled_total": 404450.0,
+      "leveled_low": 402400.0,
+      "leveled_high": null,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Field testing is excluded from this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "freight",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 12850.0,
+          "plug_low": 12200.0,
+          "plug_high": 13500.0,
+          "plug_basis": "median of Glenrock Electric Supply (fictional) $12,200, Ivydale Electrical Distributors $13,500",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $12,200",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $13,500",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Freight is not included. Equipment is quoted FOB shipping point.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 8900.0,
+          "plug_low": 8900.0,
+          "plug_high": 8900.0,
+          "plug_basis": "median of Glenrock Electric Supply (fictional) $8,900",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts per specification: $8,900",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_dunmore.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts are excluded.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 17200.0,
+          "plug_low": 15800.0,
+          "plug_high": 18600.0,
+          "plug_basis": "median of Glenrock Electric Supply (fictional) $15,800, Ivydale Electrical Distributors $18,600",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Manufacturer start-up and commissioning: $15,800",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Manufacturer start-up and commissioning: $18,600",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "training",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [
+        "field_testing",
+        "training"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "vendor": "Glenrock Electric Supply (fictional)",
+      "doc_id": "bid_glenrock.pdf",
+      "quoted_total": 416500.0,
+      "plugs_total": 0.0,
+      "leveled_total": 416500.0,
+      "leveled_low": 416500.0,
+      "leveled_high": null,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 12200.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $12,200",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "priced",
+          "amount": 8900.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $8,900",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "priced",
+          "amount": 15800.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_glenrock.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $15,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [
+        "field_testing",
+        "training"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "vendor": "Ivydale Electrical Distributors",
+      "doc_id": "bid_ivydale.pdf",
+      "quoted_total": 487700.0,
+      "plugs_total": 8900.0,
+      "leveled_total": 496600.0,
+      "leveled_low": 496600.0,
+      "leveled_high": 496600.0,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "included",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 13500.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $13,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": 8900.0,
+          "plug_low": 8900.0,
+          "plug_high": 8900.0,
+          "plug_basis": "median of Glenrock Electric Supply (fictional) $8,900",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts per specification: $8,900",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts are excluded.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.85,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "priced",
+          "amount": 18600.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $18,600",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "included",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_ivydale.pdf",
+            "locator": "p.1",
+            "quote": "Owner training: 16 hours on site, included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        }
+      ],
+      "unpriced_gaps": [],
+      "confidence": 0.85
+    }
+  ],
+  "delivery": {
+    "bid_dunmore.pdf": {
+      "vendor": "Dunmore Electric Supply",
+      "need_by": "2027-08-23",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-10-12",
+      "latest_delivery": "2027-11-23",
+      "float_days_best": -50,
+      "float_days_worst": -92,
+      "status": "late",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_dunmore.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 43-49 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_glenrock.pdf": {
+      "vendor": "Glenrock Electric Supply (fictional)",
+      "need_by": "2027-08-23",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-11-09",
+      "latest_delivery": "2027-12-07",
+      "float_days_best": -78,
+      "float_days_worst": -106,
+      "status": "late",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Lead time starts after submittal approval: +28 days per spec"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_glenrock.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 43-47 weeks after approval of submittals.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Submit shop drawings and product data within 14 days after award.\nB. Engineer review period is 14 days.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_ivydale.pdf": {
+      "vendor": "Ivydale Electrical Distributors",
+      "need_by": "2027-08-23",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-08-03",
+      "latest_delivery": "2027-08-03",
+      "float_days_best": 20,
+      "float_days_worst": 20,
+      "status": "on_time",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Vendor quoted a single lead time, not a range - real-world slip is not modelled"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_ivydale.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 33 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    }
+  },
+  "clarifications": [
+    {
+      "vendor": "Dunmore Electric Supply",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Dunmore Electric Supply",
+      "body": "Dear Dunmore Electric Supply team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal excludes field acceptance testing (bid_dunmore.pdf p.1: \"Field testing is excluded from this proposal.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please provide a price to include it.\n2. Your proposal excludes freight to jobsite (bid_dunmore.pdf p.1: \"Freight is not included. Equipment is quoted FOB shipping point.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please provide a price to include it.\n3. Your proposal excludes spare parts (bid_dunmore.pdf p.1: \"Spare parts are excluded.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please provide a price to include it.\n4. Your proposal does not mention manufacturer start-up and commissioning. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please confirm it is included, or provide a price.\n5. Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 16 hours of on-site owner training.\"). Please confirm it is included, or provide a price.\n6. Your pricing is valid for 15 days (bid_dunmore.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.\n7. Your quoted lead time (bid_dunmore.pdf p.1: \"Lead time: 43-49 weeks after receipt of order.\") puts delivery between 2027-10-12 and 2027-11-23, against a required on-site date of 2027-08-23. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "scope:field_testing",
+          "question": "Your proposal excludes field acceptance testing (bid_dunmore.pdf p.1: \"Field testing is excluded from this proposal.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_dunmore.pdf",
+              "locator": "p.1",
+              "quote": "Field testing is excluded from this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:freight",
+          "question": "Your proposal excludes freight to jobsite (bid_dunmore.pdf p.1: \"Freight is not included. Equipment is quoted FOB shipping point.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_dunmore.pdf",
+              "locator": "p.1",
+              "quote": "Freight is not included. Equipment is quoted FOB shipping point.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:spare_parts",
+          "question": "Your proposal excludes spare parts (bid_dunmore.pdf p.1: \"Spare parts are excluded.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_dunmore.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts are excluded.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:startup_commissioning",
+          "question": "Your proposal does not mention manufacturer start-up and commissioning. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 16 hours of on-site owner training.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "price_validity",
+          "question": "Your pricing is valid for 15 days (bid_dunmore.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.",
+          "evidence": [
+            {
+              "doc_id": "bid_dunmore.pdf",
+              "locator": "p.1",
+              "quote": "Pricing is valid for 15 days from the date of this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_dunmore.pdf p.1: \"Lead time: 43-49 weeks after receipt of order.\") puts delivery between 2027-10-12 and 2027-11-23, against a required on-site date of 2027-08-23. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_dunmore.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 43-49 weeks after receipt of order.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Glenrock Electric Supply (fictional)",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Glenrock Electric Supply (fictional)",
+      "body": "Dear Glenrock Electric Supply (fictional) team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n2. Your proposal states \"Bus: tin-plated aluminum.\", but the manufacturer datasheet for the quoted equipment states \"Standard bus material: aluminum, tin-plated.\". Spec spec_26_24_13.pdf p.1 requires: \"Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n3. Your proposal does not mention field acceptance testing. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please confirm it is included, or provide a price.\n4. Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 16 hours of on-site owner training.\"). Please confirm it is included, or provide a price.\n5. Your quoted lead time (bid_glenrock.pdf p.1: \"Lead time: 43-47 weeks after approval of submittals.\") puts delivery between 2027-11-09 and 2027-12-07, against a required on-site date of 2027-08-23. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "R05",
+          "question": "Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: 85 kA symmetrical.",
+              "verification": "relocated",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "R07",
+          "question": "Your proposal states \"Bus: tin-plated aluminum.\", but the manufacturer datasheet for the quoted equipment states \"Standard bus material: aluminum, tin-plated.\". Spec spec_26_24_13.pdf p.1 requires: \"Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Bus: tin-plated aluminum.",
+              "verification": "relocated",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Standard bus material: aluminum, tin-plated.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:field_testing",
+          "question": "Your proposal does not mention field acceptance testing. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 16 hours of on-site owner training.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_glenrock.pdf p.1: \"Lead time: 43-47 weeks after approval of submittals.\") puts delivery between 2027-11-09 and 2027-12-07, against a required on-site date of 2027-08-23. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than August 23, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_glenrock.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 43-47 weeks after approval of submittals.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Submit shop drawings and product data within 14 days after award.\nB. Engineer review period is 14 days.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Ivydale Electrical Distributors",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Ivydale Electrical Distributors",
+      "body": "Dear Ivydale Electrical Distributors team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal states \"Bus: tin-plated aluminum.\", but the manufacturer datasheet for the quoted equipment states \"Standard bus material: aluminum, tin-plated.\". Spec spec_26_24_13.pdf p.1 requires: \"Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n2. Your proposal excludes spare parts (bid_ivydale.pdf p.1: \"Spare parts are excluded.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please provide a price to include it.\n3. Your pricing is valid for 15 days (bid_ivydale.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.\n4. Your proposal includes an escalation clause (bid_ivydale.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "R07",
+          "question": "Your proposal states \"Bus: tin-plated aluminum.\", but the manufacturer datasheet for the quoted equipment states \"Standard bus material: aluminum, tin-plated.\". Spec spec_26_24_13.pdf p.1 requires: \"Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Bus: tin-plated aluminum.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Standard bus material: aluminum, tin-plated.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:spare_parts",
+          "question": "Your proposal excludes spare parts (bid_ivydale.pdf p.1: \"Spare parts are excluded.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts are excluded.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "price_validity",
+          "question": "Your pricing is valid for 15 days (bid_ivydale.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.",
+          "evidence": [
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Pricing is valid for 15 days from the date of this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "escalation",
+          "question": "Your proposal includes an escalation clause (bid_ivydale.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.",
+          "evidence": [
+            {
+              "doc_id": "bid_ivydale.pdf",
+              "locator": "p.1",
+              "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    }
+  ],
+  "award": {
+    "decision": "human_decision_required",
+    "recommended_vendor": null,
+    "ranking": [
+      {
+        "vendor": "Dunmore Electric Supply",
+        "quoted_total": 365500.0,
+        "leveled_total": 404450.0,
+        "critical_issues": [
+          "delivery late: 2027-10-12..2027-11-23 vs need-by 2027-08-23"
+        ],
+        "schedule_status": "late",
+        "eligible": false
+      },
+      {
+        "vendor": "Glenrock Electric Supply (fictional)",
+        "quoted_total": 416500.0,
+        "leveled_total": 416500.0,
+        "critical_issues": [
+          "R05 short_circuit_rating: conflict",
+          "R07 bus_material: conflict",
+          "delivery late: 2027-11-09..2027-12-07 vs need-by 2027-08-23"
+        ],
+        "schedule_status": "late",
+        "eligible": false
+      },
+      {
+        "vendor": "Ivydale Electrical Distributors",
+        "quoted_total": 487700.0,
+        "leveled_total": 496600.0,
+        "critical_issues": [
+          "R07 bus_material: conflict"
+        ],
+        "schedule_status": "on_time",
+        "eligible": false
+      }
+    ],
+    "reasons": [
+      "Glenrock Electric Supply (fictional) not eligible: R05 short_circuit_rating: conflict; R07 bus_material: conflict; delivery late: 2027-11-09..2027-12-07 vs need-by 2027-08-23",
+      "Ivydale Electrical Distributors not eligible: R07 bus_material: conflict",
+      "No bid is free of critical issues - send clarification requests before award"
+    ],
+    "confidence": 0.3,
+    "needs_human_review": true
+  },
+  "trust": {
+    "claims_dropped_unverifiable_quote": 0,
+    "human_review_items": 0,
+    "human_review_threshold": 0.7
+  },
+  "run": {
+    "llm_calls": 10,
+    "cache_hits": 0,
+    "input_tokens": 18549,
+    "output_tokens": 16080,
+    "est_cost_usd": 0.0458,
+    "llm_seconds": 54.3,
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "calls": [
+      {
+        "agent": "spec_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1098,
+        "output_tokens": 1932,
+        "seconds": 4.02,
+        "est_cost_usd": 0.00516,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1092,
+        "output_tokens": 1201,
+        "seconds": 4.53,
+        "est_cost_usd": 0.00333,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1105,
+        "output_tokens": 1253,
+        "seconds": 7.19,
+        "est_cost_usd": 0.00346,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1137,
+        "output_tokens": 1420,
+        "seconds": 9.14,
+        "est_cost_usd": 0.00389,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2226,
+        "output_tokens": 2535,
+        "seconds": 4.9,
+        "est_cost_usd": 0.00701,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2239,
+        "output_tokens": 2796,
+        "seconds": 7.67,
+        "est_cost_usd": 0.00766,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2284,
+        "output_tokens": 2601,
+        "seconds": 9.61,
+        "est_cost_usd": 0.00719,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2694,
+        "output_tokens": 1002,
+        "seconds": 2.67,
+        "est_cost_usd": 0.00331,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2324,
+        "output_tokens": 735,
+        "seconds": 2.19,
+        "est_cost_usd": 0.00253,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2350,
+        "output_tokens": 605,
+        "seconds": 2.38,
+        "est_cost_usd": 0.00222,
+        "cached": false
+      }
+    ],
+    "wall_seconds": 221.6
+  }
+}

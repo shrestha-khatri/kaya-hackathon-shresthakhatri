@@ -1,0 +1,75 @@
+{
+  "package": "pkg07",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 85,
+    "ampacity": 4000,
+    "warranty_months": 24,
+    "training_hours": 16,
+    "need_by": "2027-08-23",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_glenrock.pdf",
+      "vendor": "Glenrock Electric Supply (fictional)",
+      "total": 416500,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "silent",
+        "training": "silent",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 12200,
+        "startup_commissioning": 15800,
+        "spare_parts": 8900
+      },
+      "issues": {
+        "short_circuit_rating": "conflict",
+        "bus_material": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 416500.0
+    },
+    {
+      "doc_id": "bid_dunmore.pdf",
+      "vendor": "Dunmore Electric Supply (fictional)",
+      "total": 365500,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "silent",
+        "field_testing": "excluded",
+        "training": "silent",
+        "spare_parts": "excluded"
+      },
+      "prices": {},
+      "issues": {},
+      "schedule": "late",
+      "leveled_total": 404450.0
+    },
+    {
+      "doc_id": "bid_ivydale.pdf",
+      "vendor": "Ivydale Electrical Distributors (fictional)",
+      "total": 487700,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "included",
+        "training": "included",
+        "spare_parts": "excluded"
+      },
+      "prices": {
+        "freight": 13500,
+        "startup_commissioning": 18600
+      },
+      "issues": {
+        "bus_material": "deviates"
+      },
+      "schedule": "on_time",
+      "leveled_total": 496600.0
+    }
+  ]
+}

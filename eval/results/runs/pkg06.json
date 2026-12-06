@@ -1,0 +1,3244 @@
+{
+  "package": "LOW-VOLTAGE SWITCHBOARDS",
+  "need_by": "2027-06-06",
+  "spec": {
+    "doc_id": "spec_26_24_13.pdf",
+    "package_name": "LOW-VOLTAGE SWITCHBOARDS",
+    "need_by_date": "2027-06-06",
+    "need_by_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Switchboards shall be delivered to the jobsite no later than June 6, 2027.",
+      "verification": "exact",
+      "match_score": 1.0
+    },
+    "submittal_days": 28,
+    "submittal_evidence": {
+      "doc_id": "spec_26_24_13.pdf",
+      "locator": "p.1",
+      "quote": "Submit shop drawings and product data within 14 days after award.\nB. Engineer review period is 14 days.",
+      "verification": "exact",
+      "match_score": 1.0
+    },
+    "requirements": [
+      {
+        "id": "R01",
+        "category": "commercial",
+        "parameter": "delivery_terms",
+        "requirement": "Pricing shall be FOB jobsite with freight included.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": "freight",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R02",
+        "category": "warranty",
+        "parameter": "warranty_months",
+        "requirement": "Manufacturer warranty shall be not less than 36 months from date of substantial completion.",
+        "comparator": ">=",
+        "value": 36.0,
+        "unit": "months",
+        "scope_category": null,
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R03",
+        "category": "electrical_rating",
+        "parameter": "system_voltage",
+        "requirement": "System voltage shall be 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+        "comparator": null,
+        "value": 480.0,
+        "unit": "V",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R04",
+        "category": "electrical_rating",
+        "parameter": "main_bus_ampacity",
+        "requirement": "Main bus ampacity shall be 4000 A.",
+        "comparator": "=",
+        "value": 4000.0,
+        "unit": "A",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R05",
+        "category": "electrical_rating",
+        "parameter": "short_circuit_rating",
+        "requirement": "Short-circuit rating shall be fully rated, not less than 85 kA symmetrical at 480 V.",
+        "comparator": ">=",
+        "value": 85.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R06",
+        "category": "standards_listing",
+        "parameter": "listing",
+        "requirement": "Switchboards shall be listed to UL 891 and so labeled.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R07",
+        "category": "construction",
+        "parameter": "bus_material",
+        "requirement": "Bus bars shall be copper, silver-plated, and aluminum bus is not acceptable.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R08",
+        "category": "construction",
+        "parameter": "enclosure_type",
+        "requirement": "Enclosure shall be NEMA 1, front accessible.",
+        "comparator": null,
+        "value": 1.0,
+        "unit": "NEMA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R09",
+        "category": "features",
+        "parameter": "main_breaker",
+        "requirement": "Main breaker shall have an electronic trip unit with LSIG functions.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R10",
+        "category": "features",
+        "parameter": "arc_energy_reduction",
+        "requirement": "An arc energy reduction maintenance switch in accordance with NEC 240.87 shall be provided.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R11",
+        "category": "features",
+        "parameter": "surge_protective_device",
+        "requirement": "Integral surge protective device shall be rated 200 kA per phase.",
+        "comparator": "=",
+        "value": 200.0,
+        "unit": "kA",
+        "scope_category": null,
+        "critical": true,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R12",
+        "category": "services",
+        "parameter": "start_up_commissioning",
+        "requirement": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": "startup_commissioning",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R13",
+        "category": "testing",
+        "parameter": "field_acceptance_testing",
+        "requirement": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+        "comparator": null,
+        "value": null,
+        "unit": null,
+        "scope_category": "field_testing",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R14",
+        "category": "services",
+        "parameter": "training_hours",
+        "requirement": "Supplier shall provide 4 hours of on-site owner training.",
+        "comparator": "=",
+        "value": 4.0,
+        "unit": "hours",
+        "scope_category": "training",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 4 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      {
+        "id": "R15",
+        "category": "services",
+        "parameter": "spare_trip_units",
+        "requirement": "Supplier shall furnish one spare trip unit of each type and size.",
+        "comparator": null,
+        "value": 1.0,
+        "unit": null,
+        "scope_category": "spare_parts",
+        "critical": false,
+        "evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      }
+    ],
+    "dropped_claims": []
+  },
+  "bids": [
+    {
+      "doc_id": "bid_birchfield.pdf",
+      "vendor": "Birchfield Electrical Distributors (fictional)",
+      "total_price": 440100.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_birchfield.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $440,100",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Birchfield Electric Mfg. BIR-Line switchboards, catalog BI60-SB-5000",
+          "status": "priced",
+          "amount": 416500.0,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $416,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "priced",
+          "amount": 17800.0,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $17,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "spare_parts",
+          "description": "Spare parts per specification",
+          "status": "priced",
+          "amount": 5800.0,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $5,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "training",
+          "description": "Training by others",
+          "status": "excluded",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Training by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 36 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 15 days from the date of this proposal.",
+          "days": 15,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 15 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "escalation",
+          "text": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 19.0,
+        "max_weeks": 21.0,
+        "basis": "ARO",
+        "evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 19-21 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Birchfield Electric Mfg.",
+          "model": "BI60-SB-5000",
+          "description": "BIR-Line switchboards, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Birchfield Electric Mfg. BIR-Line switchboards, catalog BI60-SB-5000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "4000 A main bus",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "36 months",
+          "value": 36.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_cedarline.pdf",
+      "vendor": "Cedarline Electrical Distributors (fictional)",
+      "total_price": 440900.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_cedarline.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $440,900",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Cedarline Electric Mfg. CED-Line switchboards, catalog CE86-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "status": "priced",
+          "amount": 406700.0,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $406,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 8500.0,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $8,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "priced",
+          "amount": 14700.0,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $14,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field acceptance testing per ANSI/NETA ATS",
+          "status": "priced",
+          "amount": 11000.0,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $11,000",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 36 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 15 days from the date of this proposal.",
+          "days": 15,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 15 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": 30,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "escalation",
+          "text": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 35.0,
+        "max_weeks": 35.0,
+        "basis": "ARO",
+        "evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 35 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Cedarline Electric Mfg.",
+          "model": "CE86-SB-4000",
+          "description": "Two (2) Cedarline Electric Mfg. CED-Line switchboards, catalog CE86-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Cedarline Electric Mfg. CED-Line switchboards, catalog CE86-SB-4000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "main_bus_ampacity",
+          "value_text": "4000 A",
+          "value": 4000.0,
+          "unit": "A",
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA symmetrical",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "36 months",
+          "value": 36.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    },
+    {
+      "doc_id": "bid_hartwell.pdf",
+      "vendor": "Hartwell Switchgear Co.",
+      "total_price": 413700.0,
+      "currency": "USD",
+      "total_price_evidence": {
+        "doc_id": "bid_hartwell.pdf",
+        "locator": "p.1",
+        "quote": "Total lump sum price: $413,700",
+        "verification": "exact",
+        "match_score": 1.0
+      },
+      "scope_items": [
+        {
+          "scope_category": "equipment",
+          "description": "Two (2) Hartwell Electric Mfg. HAR-Line switchboards, catalog HA90-SB-5000",
+          "status": "priced",
+          "amount": 392200.0,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Equipment (2 switchboards): $392,200",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "freight",
+          "description": "Freight to jobsite",
+          "status": "priced",
+          "amount": 10700.0,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $10,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "description": "Manufacturer start-up and commissioning",
+          "status": "included",
+          "amount": null,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "scope_category": "field_testing",
+          "description": "Field acceptance testing per ANSI/NETA ATS",
+          "status": "priced",
+          "amount": 10800.0,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $10,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "conditions": [
+        {
+          "type": "warranty",
+          "text": "Warranty: 36 months from date of substantial completion.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "price_validity",
+          "text": "Pricing is valid for 45 days from the date of this proposal.",
+          "days": 45,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Pricing is valid for 45 days from the date of this proposal.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "payment_terms",
+          "text": "Payment terms: net 30 days.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Payment terms: net 30 days.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "type": "escalation",
+          "text": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+          "days": null,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "confidence": 0.95
+        }
+      ],
+      "lead_time": {
+        "min_weeks": 19.0,
+        "max_weeks": 19.0,
+        "basis": "ARO",
+        "evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 19 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "confidence": 0.95
+      },
+      "products": [
+        {
+          "manufacturer": "Hartwell Electric Mfg.",
+          "model": "HA90-SB-5000",
+          "description": "HAR-Line switchboards, 480Y/277 V, 4000 A main bus",
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Two (2) Hartwell Electric Mfg. HAR-Line switchboards, catalog HA90-SB-5000, 480Y/277 V, 4000 A main bus.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "technical_claims": [
+        {
+          "parameter": "short_circuit_rating",
+          "value_text": "85 kA",
+          "value": 85.0,
+          "unit": "kA",
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Short-circuit rating: 85 kA symmetrical.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "bus_material",
+          "value_text": "copper, silver-plated",
+          "value": null,
+          "unit": null,
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Bus: copper, silver-plated.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "enclosure",
+          "value_text": "NEMA 1",
+          "value": 1.0,
+          "unit": "NEMA",
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Enclosure: NEMA 1.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        },
+        {
+          "parameter": "warranty_months",
+          "value_text": "36 months",
+          "value": 36.0,
+          "unit": "months",
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Warranty: 36 months from date of substantial completion.",
+            "verification": "exact",
+            "match_score": 1.0
+          }
+        }
+      ],
+      "dropped_claims": [],
+      "needs_human_review": []
+    }
+  ],
+  "compliance": {
+    "bid_birchfield.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "delivery_terms",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "The bid and datasheet do not mention delivery terms or whether freight is included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal does not mention FOB jobsite or freight included.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "36 months warranty",
+        "bid_value": 36.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly states a 36-month manufacturer warranty from the date of substantial completion, meeting the requirement of not less than 36 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire, 60 Hz (implied by 480Y/277 V)",
+        "bid_value": 480.0,
+        "datasheet_value": 480.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Birchfield Electric Mfg. BIR-Line switchboards, catalog BI60-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "The BIR-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and the datasheet confirm the 480Y/277 V system voltage.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet state the equipment is for 480Y/277 V systems.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Birchfield Electric Mfg. BIR-Line switchboards, catalog BI60-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid offers a 4000 A main bus, which matches the required ampacity. The datasheet indicates it supports up to 5000 A.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states a 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "85 kA symmetrical short-circuit rating",
+        "bid_value": 85.0,
+        "datasheet_value": 150.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 150 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid offers 85 kA, meeting the minimum 85 kA requirement, and the datasheet confirms a rating up to 150 kA.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states an 85 kA symmetrical short-circuit rating.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "The BIR-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The matching datasheet confirms the switchboard is listed to UL 891.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet confirms UL 891 listing.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated bus bars",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and the datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states copper, silver-plated bus bars.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible enclosure",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Both bid and datasheet confirm NEMA 1 front-accessible enclosure.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states NEMA 1 enclosure.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic LSIG trip unit",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid explicitly includes an electronic LSIG trip unit for the main breaker.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states the main breaker has an electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid confirms the provision of an arc energy reduction maintenance switch.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal includes the arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase surge protective device",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both the bid and the datasheet confirm an integral SPD rated at 200 kA per phase.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The proposal states integral SPD 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "start_up_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: $17,800",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes manufacturer start-up and commissioning as a priced line item within the total proposal.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions field acceptance testing per ANSI/NETA ATS.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid does not mention field acceptance testing or ANSI/NETA ATS anywhere.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training_hours",
+        "critical": false,
+        "status": "deviates",
+        "offered": "Training by others (excluded by supplier)",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 4 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "- Training by others.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid explicitly clarifies and excludes training (\"Training by others\"), taking exception to the 4 hours of on-site owner training required.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid explicitly excludes training under clarifications and exclusions.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "complies",
+        "offered": "Spare parts per specification included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Spare parts per specification: $5,800",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid includes spare parts per specification (which encompasses spare trip units) as a line item.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      }
+    ],
+    "bid_cedarline.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "delivery_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight charged separately at $8,500",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $8,500",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Specification requires pricing FOB jobsite with freight included. The bid lists freight as a separate line item of $8,500 in addition to equipment.",
+        "checks": [
+          "bid scope line shows freight is priced -> complies"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "36 months",
+        "bid_value": 36.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "The bid offers a 36-month warranty from substantial completion, which meets the requirement of not less than 36 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire, 60 Hz",
+        "bid_value": 480.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Cedarline Electric Mfg. CED-Line switchboards, catalog CE86-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "The CED-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm 480Y/277 V system voltage.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm the switchboards are for 480Y/277 V systems.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A",
+        "bid_value": 4000.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Cedarline Electric Mfg. CED-Line switchboards, catalog CE86-SB-4000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Main bus ampacity is offered at 4000 A as specified.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The equipment description specifies a 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "complies",
+        "offered": "85 kA symmetrical",
+        "bid_value": 85.0,
+        "datasheet_value": 150.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 150 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Short-circuit rating is 85 kA symmetrical, meeting the requirement of >= 85 kA.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states a short-circuit rating of 85 kA symmetrical.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "The CED-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Datasheet explicitly confirms UL 891 listing.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states the switchboard is UL 891 listed.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid and datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid specifies copper, silver-plated bus bars.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid and datasheet confirm NEMA 1 enclosure and front accessibility.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid specifies NEMA 1 enclosure.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic trip unit with LSIG functions",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid and datasheet confirm electronic trip unit with LSIG functions.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states the main breaker has an electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid confirms the arc energy reduction maintenance switch is included.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid includes an arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Integral SPD rated 200 kA per phase is confirmed in bid and datasheet.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid lists an integral SPD 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "start_up_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning included as a priced line item",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: $14,700",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Start-up and commissioning is included in the proposal pricing.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "complies",
+        "offered": "Field acceptance testing per ANSI/NETA ATS included as a priced line item",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Field acceptance testing per ANSI/NETA ATS: $11,000",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Field acceptance testing per ANSI/NETA ATS is included in the proposal pricing.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training_hours",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 4 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions on-site owner training hours.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Training hours are not mentioned anywhere in the bid document.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions spare trip units.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Spare trip units are not mentioned anywhere in the bid document.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      }
+    ],
+    "bid_hartwell.pdf": [
+      {
+        "requirement_id": "R01",
+        "parameter": "delivery_terms",
+        "critical": false,
+        "status": "complies",
+        "offered": "Freight to jobsite included in total",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Pricing shall be FOB jobsite with freight included.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Freight to jobsite: $10,700",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid includes freight to jobsite within the pricing structure.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R02",
+        "parameter": "warranty_months",
+        "critical": false,
+        "status": "complies",
+        "offered": "36 months warranty",
+        "bid_value": 36.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer warranty shall be not less than 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Warranty: 36 months from date of substantial completion.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Bid offers 36 months warranty, which meets the requirement of not less than 36 months.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R03",
+        "parameter": "system_voltage",
+        "critical": true,
+        "status": "complies",
+        "offered": "480Y/277 V, 3-phase, 4-wire, 60 Hz",
+        "bid_value": 480.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Hartwell Electric Mfg. HAR-Line switchboards, catalog HA90-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "The HAR-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "System voltage matches 480Y/277 V in both bid and datasheet.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid and datasheet confirm the 480Y/277 V system voltage.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R04",
+        "parameter": "main_bus_ampacity",
+        "critical": true,
+        "status": "complies",
+        "offered": "4000 A main bus",
+        "bid_value": 4000.0,
+        "datasheet_value": 5000.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main bus ampacity: 4000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Two (2) Hartwell Electric Mfg. HAR-Line switchboards, catalog HA90-SB-5000, 480Y/277 V, 4000 A main bus.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Main bus: up to 5000 A.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Bid offers 4000 A main bus as required, which is within the datasheet capacity of up to 5000 A.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states 4000 A main bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R05",
+        "parameter": "short_circuit_rating",
+        "critical": true,
+        "status": "conflict",
+        "offered": "85 kA symmetrical in bid, 42 kA in datasheet",
+        "bid_value": 85.0,
+        "datasheet_value": 42.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit rating: 85 kA symmetrical.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "The bid claims 85 kA symmetrical, but the manufacturer datasheet for the quoted model specifies only 42 kA symmetrical, creating a conflict.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "Bid says 85 kA, but datasheet says 42 kA symmetrical at 480 VAC.",
+        "confidence": 0.97,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R06",
+        "parameter": "listing",
+        "critical": true,
+        "status": "complies",
+        "offered": "UL 891 listed",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be listed to UL 891 and so labeled.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "The HAR-Line switchboard is a front-accessible, UL 891 listed switchboard for 480Y/277 V systems.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Datasheet confirms UL 891 listing.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The datasheet states it is a UL 891 listed switchboard.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R07",
+        "parameter": "bus_material",
+        "critical": true,
+        "status": "complies",
+        "offered": "Copper, silver-plated bus",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Bus bars shall be copper, silver-plated. Aluminum bus is not acceptable.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Bus: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Standard bus material: copper, silver-plated.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Both bid and datasheet confirm copper, silver-plated bus bars.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states copper, silver-plated bus.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R08",
+        "parameter": "enclosure_type",
+        "critical": true,
+        "status": "complies",
+        "offered": "NEMA 1, front accessible",
+        "bid_value": 1.0,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1, front accessible.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Enclosure: NEMA 1.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Enclosure is NEMA 1 and front accessible in both bid and datasheet.",
+        "checks": [
+          "datasheet quote not found in datasheet - discarded"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states NEMA 1 enclosure.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R09",
+        "parameter": "main_breaker",
+        "critical": true,
+        "status": "complies",
+        "offered": "Electronic trip unit with LSIG functions",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker: electronic trip unit with LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Electronic trip units with LSI or LSIG functions.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Electronic trip unit with LSIG functions is offered in the bid and supported by the datasheet.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid states main breaker with electronic LSIG trip unit.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R10",
+        "parameter": "arc_energy_reduction",
+        "critical": true,
+        "status": "complies",
+        "offered": "Arc energy reduction maintenance switch included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch in accordance with NEC 240.87.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Main breaker with electronic LSIG trip unit and arc energy reduction maintenance switch.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Arc energy reduction maintenance switch available.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Arc energy reduction maintenance switch is included in the bid.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid mentions the arc energy reduction maintenance switch.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R11",
+        "parameter": "surge_protective_device",
+        "critical": true,
+        "status": "complies",
+        "offered": "Integral SPD rated 200 kA per phase",
+        "bid_value": 200.0,
+        "datasheet_value": 200.0,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device rated 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Integral SPD 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": {
+          "doc_id": "datasheet_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Integral surge protective device, up to 200 kA per phase.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "explanation": "Integral surge protective device is rated 200 kA per phase in both bid and datasheet.",
+        "checks": [
+          "numeric check passed"
+        ],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid mentions integral SPD 200 kA per phase.",
+        "confidence": 0.95,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R12",
+        "parameter": "start_up_commissioning",
+        "critical": false,
+        "status": "complies",
+        "offered": "Manufacturer start-up and commissioning included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include manufacturer start-up and commissioning by a factory-trained service engineer.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Manufacturer start-up and commissioning: included",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Manufacturer start-up and commissioning is included in the bid.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R13",
+        "parameter": "field_acceptance_testing",
+        "critical": false,
+        "status": "complies",
+        "offered": "Field acceptance testing included",
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall include field acceptance testing per ANSI/NETA ATS.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Field acceptance testing per ANSI/NETA ATS: $10,800",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "datasheet_evidence": null,
+        "explanation": "Field acceptance testing per ANSI/NETA ATS is included in the bid scope and pricing.",
+        "checks": [],
+        "skeptic_verdict": null,
+        "skeptic_reason": null,
+        "confidence": 0.9,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R14",
+        "parameter": "training_hours",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall provide 4 hours of on-site owner training.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions on-site owner training hours.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid does not mention 4 hours of on-site owner training.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      },
+      {
+        "requirement_id": "R15",
+        "parameter": "spare_trip_units",
+        "critical": false,
+        "status": "missing",
+        "offered": null,
+        "bid_value": null,
+        "datasheet_value": null,
+        "spec_evidence": {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Supplier shall furnish one spare trip unit of each type and size.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        "bid_evidence": null,
+        "datasheet_evidence": null,
+        "explanation": "Neither the bid nor the datasheet mentions spare trip units.",
+        "checks": [],
+        "skeptic_verdict": "supported",
+        "skeptic_reason": "The bid does not mention spare trip units.",
+        "confidence": 0.8,
+        "needs_human_review": false
+      }
+    ]
+  },
+  "leveling": [
+    {
+      "vendor": "Birchfield Electrical Distributors (fictional)",
+      "doc_id": "bid_birchfield.pdf",
+      "quoted_total": 440100.0,
+      "plugs_total": 20500.0,
+      "leveled_total": 460600.0,
+      "leveled_low": 459400.0,
+      "leveled_high": null,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 10900.0,
+          "plug_low": 10800.0,
+          "plug_high": 11000.0,
+          "plug_basis": "median of Cedarline Electrical Distributors (fictional) $11,000, Hartwell Switchgear Co. $10,800",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_cedarline.pdf",
+              "locator": "p.1",
+              "quote": "Field acceptance testing per ANSI/NETA ATS: $11,000",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_hartwell.pdf",
+              "locator": "p.1",
+              "quote": "Field acceptance testing per ANSI/NETA ATS: $10,800",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "freight",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 9600.0,
+          "plug_low": 8500.0,
+          "plug_high": 10700.0,
+          "plug_basis": "median of Cedarline Electrical Distributors (fictional) $8,500, Hartwell Switchgear Co. $10,700",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_cedarline.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $8,500",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_hartwell.pdf",
+              "locator": "p.1",
+              "quote": "Freight to jobsite: $10,700",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "priced",
+          "amount": 5800.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Spare parts per specification: $5,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "priced",
+          "amount": 17800.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $17,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "excluded",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_birchfield.pdf",
+            "locator": "p.1",
+            "quote": "Training by others.",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [
+        "training"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "vendor": "Cedarline Electrical Distributors (fictional)",
+      "doc_id": "bid_cedarline.pdf",
+      "quoted_total": 440900.0,
+      "plugs_total": 5800.0,
+      "leveled_total": 446700.0,
+      "leveled_low": 446700.0,
+      "leveled_high": null,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "priced",
+          "amount": 11000.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $11,000",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 8500.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $8,500",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 5800.0,
+          "plug_low": 5800.0,
+          "plug_high": 5800.0,
+          "plug_basis": "median of Birchfield Electrical Distributors (fictional) $5,800",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_birchfield.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts per specification: $5,800",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "priced",
+          "amount": 14700.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_cedarline.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: $14,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.5,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [
+        "training"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "vendor": "Hartwell Switchgear Co.",
+      "doc_id": "bid_hartwell.pdf",
+      "quoted_total": 413700.0,
+      "plugs_total": 5800.0,
+      "leveled_total": 419500.0,
+      "leveled_low": 419500.0,
+      "leveled_high": 419500.0,
+      "lines": [
+        {
+          "scope_category": "field_testing",
+          "status": "priced",
+          "amount": 10800.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Field acceptance testing per ANSI/NETA ATS: $10,800",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "freight",
+          "status": "priced",
+          "amount": 10700.0,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Freight to jobsite: $10,700",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "spare_parts",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": 5800.0,
+          "plug_low": 5800.0,
+          "plug_high": 5800.0,
+          "plug_basis": "median of Birchfield Electrical Distributors (fictional) $5,800",
+          "plug_evidence": [
+            {
+              "doc_id": "bid_birchfield.pdf",
+              "locator": "p.1",
+              "quote": "Spare parts per specification: $5,800",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "supported",
+          "confidence": 0.7,
+          "clarification_needed": true
+        },
+        {
+          "scope_category": "startup_commissioning",
+          "status": "included",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": {
+            "doc_id": "bid_hartwell.pdf",
+            "locator": "p.1",
+            "quote": "Manufacturer start-up and commissioning: included",
+            "verification": "exact",
+            "match_score": 1.0
+          },
+          "spec_required": true,
+          "skeptic_verdict": null,
+          "confidence": 1.0,
+          "clarification_needed": false
+        },
+        {
+          "scope_category": "training",
+          "status": "silent",
+          "amount": null,
+          "plug_amount": null,
+          "plug_low": null,
+          "plug_high": null,
+          "plug_basis": null,
+          "plug_evidence": [],
+          "evidence": null,
+          "spec_required": true,
+          "skeptic_verdict": "refuted",
+          "confidence": 0.45,
+          "clarification_needed": true
+        }
+      ],
+      "unpriced_gaps": [],
+      "confidence": 0.45
+    }
+  ],
+  "delivery": {
+    "bid_birchfield.pdf": {
+      "vendor": "Birchfield Electrical Distributors (fictional)",
+      "need_by": "2027-06-06",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-04-27",
+      "latest_delivery": "2027-05-11",
+      "float_days_best": 40,
+      "float_days_worst": 26,
+      "status": "on_time",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 6, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_birchfield.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 19-21 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_cedarline.pdf": {
+      "vendor": "Cedarline Electrical Distributors (fictional)",
+      "need_by": "2027-06-06",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-08-17",
+      "latest_delivery": "2027-08-17",
+      "float_days_best": -72,
+      "float_days_worst": -72,
+      "status": "late",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Vendor quoted a single lead time, not a range - real-world slip is not modelled"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 6, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_cedarline.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 35 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    },
+    "bid_hartwell.pdf": {
+      "vendor": "Hartwell Switchgear Co.",
+      "need_by": "2027-06-06",
+      "award_date": "2026-12-15",
+      "earliest_delivery": "2027-04-27",
+      "latest_delivery": "2027-04-27",
+      "float_days_best": 40,
+      "float_days_worst": 40,
+      "status": "on_time",
+      "assumptions": [
+        "Purchase order issued on 2026-12-15",
+        "Vendor quoted a single lead time, not a range - real-world slip is not modelled"
+      ],
+      "evidence": [
+        {
+          "doc_id": "spec_26_24_13.pdf",
+          "locator": "p.1",
+          "quote": "Switchboards shall be delivered to the jobsite no later than June 6, 2027.",
+          "verification": "exact",
+          "match_score": 1.0
+        },
+        {
+          "doc_id": "bid_hartwell.pdf",
+          "locator": "p.1",
+          "quote": "Lead time: 19 weeks after receipt of order.",
+          "verification": "exact",
+          "match_score": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "needs_human_review": false
+    }
+  },
+  "clarifications": [
+    {
+      "vendor": "Birchfield Electrical Distributors (fictional)",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Birchfield Electrical Distributors (fictional)",
+      "body": "Dear Birchfield Electrical Distributors (fictional) team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal does not mention field acceptance testing. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please confirm it is included, or provide a price.\n2. Your proposal does not mention freight to jobsite. The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please confirm it is included, or provide a price.\n3. Your proposal excludes owner training (bid_birchfield.pdf p.1: \"Training by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please provide a price to include it.\n4. Your pricing is valid for 15 days (bid_birchfield.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.\n5. Your proposal includes an escalation clause (bid_birchfield.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "scope:field_testing",
+          "question": "Your proposal does not mention field acceptance testing. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall include field acceptance testing per ANSI/NETA ATS.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:freight",
+          "question": "Your proposal does not mention freight to jobsite. The specification requires it (spec_26_24_13.pdf p.1: \"Pricing shall be FOB jobsite with freight included.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal excludes owner training (bid_birchfield.pdf p.1: \"Training by others.\"). The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please provide a price to include it.",
+          "evidence": [
+            {
+              "doc_id": "bid_birchfield.pdf",
+              "locator": "p.1",
+              "quote": "Training by others.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "price_validity",
+          "question": "Your pricing is valid for 15 days (bid_birchfield.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.",
+          "evidence": [
+            {
+              "doc_id": "bid_birchfield.pdf",
+              "locator": "p.1",
+              "quote": "Pricing is valid for 15 days from the date of this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "escalation",
+          "question": "Your proposal includes an escalation clause (bid_birchfield.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.",
+          "evidence": [
+            {
+              "doc_id": "bid_birchfield.pdf",
+              "locator": "p.1",
+              "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Cedarline Electrical Distributors (fictional)",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Cedarline Electrical Distributors (fictional)",
+      "body": "Dear Cedarline Electrical Distributors (fictional) team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal does not mention spare parts. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please confirm it is included, or provide a price.\n2. Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please confirm it is included, or provide a price.\n3. Your pricing is valid for 15 days (bid_cedarline.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.\n4. Your proposal includes an escalation clause (bid_cedarline.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.\n5. Your quoted lead time (bid_cedarline.pdf p.1: \"Lead time: 35 weeks after receipt of order.\") puts delivery between 2027-08-17 and 2027-08-17, against a required on-site date of 2027-06-06. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "scope:spare_parts",
+          "question": "Your proposal does not mention spare parts. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "price_validity",
+          "question": "Your pricing is valid for 15 days (bid_cedarline.pdf p.1: \"Pricing is valid for 15 days from the date of this proposal.\"). Please extend price validity to at least 30 days to allow for award.",
+          "evidence": [
+            {
+              "doc_id": "bid_cedarline.pdf",
+              "locator": "p.1",
+              "quote": "Pricing is valid for 15 days from the date of this proposal.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "escalation",
+          "question": "Your proposal includes an escalation clause (bid_cedarline.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.",
+          "evidence": [
+            {
+              "doc_id": "bid_cedarline.pdf",
+              "locator": "p.1",
+              "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "lead_time",
+          "question": "Your quoted lead time (bid_cedarline.pdf p.1: \"Lead time: 35 weeks after receipt of order.\") puts delivery between 2027-08-17 and 2027-08-17, against a required on-site date of 2027-06-06. Please confirm whether an earlier factory slot or expedite option is available, and at what cost.",
+          "evidence": [
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Switchboards shall be delivered to the jobsite no later than June 6, 2027.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "bid_cedarline.pdf",
+              "locator": "p.1",
+              "quote": "Lead time: 35 weeks after receipt of order.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    },
+    {
+      "vendor": "Hartwell Switchgear Co.",
+      "subject": "Clarification request - LOW-VOLTAGE SWITCHBOARDS - Hartwell Switchgear Co.",
+      "body": "Dear Hartwell Switchgear Co. team,\n\nThank you for your proposal for LOW-VOLTAGE SWITCHBOARDS. Before we can complete our evaluation, please clarify the following:\n\n1. Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.\n2. Your proposal does not mention spare parts. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please confirm it is included, or provide a price.\n3. Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please confirm it is included, or provide a price.\n4. Your proposal includes an escalation clause (bid_hartwell.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.\n\nPlease reply within 3 business days.\n\nRegards,\nProcurement team",
+      "items": [
+        {
+          "ref": "R05",
+          "question": "Your proposal states \"Short-circuit rating: 85 kA symmetrical.\", but the manufacturer datasheet for the quoted equipment states \"Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.\". Spec spec_26_24_13.pdf p.1 requires: \"Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.\". Please confirm the rating of the equipment you are offering and provide certified test data.",
+          "evidence": [
+            {
+              "doc_id": "bid_hartwell.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: 85 kA symmetrical.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "datasheet_hartwell.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit withstand rating: 42 kA symmetrical at 480 VAC.",
+              "verification": "exact",
+              "match_score": 1.0
+            },
+            {
+              "doc_id": "spec_26_24_13.pdf",
+              "locator": "p.1",
+              "quote": "Short-circuit rating: fully rated, not less than 85 kA symmetrical at 480 V.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        },
+        {
+          "ref": "scope:spare_parts",
+          "question": "Your proposal does not mention spare parts. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall furnish one spare trip unit of each type and size.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "scope:training",
+          "question": "Your proposal does not mention owner training. The specification requires it (spec_26_24_13.pdf p.1: \"Supplier shall provide 4 hours of on-site owner training.\"). Please confirm it is included, or provide a price.",
+          "evidence": []
+        },
+        {
+          "ref": "escalation",
+          "question": "Your proposal includes an escalation clause (bid_hartwell.pdf p.1: \"Copper and steel price adjustment will be applied at time of release for manufacture.\"). Please provide a firm price or a capped escalation.",
+          "evidence": [
+            {
+              "doc_id": "bid_hartwell.pdf",
+              "locator": "p.1",
+              "quote": "Copper and steel price adjustment will be applied at time of release for manufacture.",
+              "verification": "exact",
+              "match_score": 1.0
+            }
+          ]
+        }
+      ],
+      "status": "draft_awaiting_approval"
+    }
+  ],
+  "award": {
+    "decision": "human_decision_required",
+    "recommended_vendor": "Birchfield Electrical Distributors (fictional)",
+    "ranking": [
+      {
+        "vendor": "Birchfield Electrical Distributors (fictional)",
+        "quoted_total": 440100.0,
+        "leveled_total": 460600.0,
+        "critical_issues": [],
+        "schedule_status": "on_time",
+        "eligible": true
+      },
+      {
+        "vendor": "Hartwell Switchgear Co.",
+        "quoted_total": 413700.0,
+        "leveled_total": 419500.0,
+        "critical_issues": [
+          "R05 short_circuit_rating: conflict"
+        ],
+        "schedule_status": "on_time",
+        "eligible": false
+      },
+      {
+        "vendor": "Cedarline Electrical Distributors (fictional)",
+        "quoted_total": 440900.0,
+        "leveled_total": 446700.0,
+        "critical_issues": [
+          "delivery late: 2027-08-17..2027-08-17 vs need-by 2027-06-06"
+        ],
+        "schedule_status": "late",
+        "eligible": false
+      }
+    ],
+    "reasons": [
+      "Birchfield Electrical Distributors (fictional): lowest leveled cost ($460,600) among bids with no confirmed critical issue; delivery on_time",
+      "Hartwell Switchgear Co. has the lowest quoted price ($413,700) but is $419,500 once excluded scope is added back and has critical issues: R05 short_circuit_rating: conflict",
+      "Cedarline Electrical Distributors (fictional) not eligible: delivery late: 2027-08-17..2027-08-17 vs need-by 2027-06-06"
+    ],
+    "confidence": 0.5,
+    "needs_human_review": true
+  },
+  "trust": {
+    "claims_dropped_unverifiable_quote": 0,
+    "human_review_items": 0,
+    "human_review_threshold": 0.7
+  },
+  "run": {
+    "llm_calls": 10,
+    "cache_hits": 0,
+    "input_tokens": 18383,
+    "output_tokens": 16030,
+    "est_cost_usd": 0.0456,
+    "llm_seconds": 55.3,
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "calls": [
+      {
+        "agent": "spec_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1096,
+        "output_tokens": 1930,
+        "seconds": 3.95,
+        "est_cost_usd": 0.00515,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1114,
+        "output_tokens": 1275,
+        "seconds": 4.87,
+        "est_cost_usd": 0.00352,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1130,
+        "output_tokens": 1340,
+        "seconds": 7.2,
+        "est_cost_usd": 0.00369,
+        "cached": false
+      },
+      {
+        "agent": "bid_reader",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 1122,
+        "output_tokens": 1208,
+        "seconds": 8.67,
+        "est_cost_usd": 0.00336,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2251,
+        "output_tokens": 2649,
+        "seconds": 5.67,
+        "est_cost_usd": 0.0073,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2265,
+        "output_tokens": 2650,
+        "seconds": 7.61,
+        "est_cost_usd": 0.0073,
+        "cached": false
+      },
+      {
+        "agent": "compliance_checker",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2255,
+        "output_tokens": 2571,
+        "seconds": 9.32,
+        "est_cost_usd": 0.0071,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2453,
+        "output_tokens": 991,
+        "seconds": 3.06,
+        "est_cost_usd": 0.00321,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2353,
+        "output_tokens": 725,
+        "seconds": 2.58,
+        "est_cost_usd": 0.00252,
+        "cached": false
+      },
+      {
+        "agent": "skeptic",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 2344,
+        "output_tokens": 691,
+        "seconds": 2.39,
+        "est_cost_usd": 0.00243,
+        "cached": false
+      }
+    ],
+    "wall_seconds": 220.8
+  }
+}

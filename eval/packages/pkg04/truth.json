@@ -1,0 +1,78 @@
+{
+  "package": "pkg04",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 65,
+    "ampacity": 4000,
+    "warranty_months": 18,
+    "training_hours": 4,
+    "need_by": "2027-06-04",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_elmstead.pdf",
+      "vendor": "Elmstead Power Equipment (fictional)",
+      "total": 437400,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "excluded",
+        "field_testing": "included",
+        "training": "silent",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 7100,
+        "spare_parts": 4600
+      },
+      "issues": {},
+      "schedule": "late",
+      "leveled_total": 455900.0
+    },
+    {
+      "doc_id": "bid_juniper.pdf",
+      "vendor": "Juniper Ridge Power Systems (fictional)",
+      "total": 404300,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "priced",
+        "field_testing": "silent",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "startup_commissioning": 18500,
+        "spare_parts": 7200
+      },
+      "issues": {
+        "bus_material": "deviates",
+        "training_hours": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 411750.0
+    },
+    {
+      "doc_id": "bid_hartwell.pdf",
+      "vendor": "Hartwell Electric Supply (fictional)",
+      "total": 445700,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "included",
+        "field_testing": "included",
+        "training": "excluded",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 7800,
+        "spare_parts": 8000
+      },
+      "issues": {
+        "short_circuit_rating": "deviates",
+        "warranty": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 445700.0
+    }
+  ]
+}

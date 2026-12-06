@@ -1,0 +1,82 @@
+{
+  "package": "pkg01",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 85,
+    "ampacity": 4000,
+    "warranty_months": 18,
+    "training_hours": 8,
+    "need_by": "2027-08-23",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_birchfield.pdf",
+      "vendor": "Birchfield Power Systems (fictional)",
+      "total": 477200,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "freight": 9000,
+        "startup_commissioning": 14500,
+        "field_testing": 12600,
+        "spare_parts": 8100
+      },
+      "issues": {
+        "short_circuit_rating": "conflict",
+        "bus_material": "deviates",
+        "warranty": "deviates"
+      },
+      "schedule": "on_time",
+      "leveled_total": 477200.0
+    },
+    {
+      "doc_id": "bid_pinecrest.pdf",
+      "vendor": "Pinecrest Electric Supply (fictional)",
+      "total": 417900,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "excluded",
+        "spare_parts": "excluded"
+      },
+      "prices": {
+        "startup_commissioning": 16800,
+        "field_testing": 8500
+      },
+      "issues": {},
+      "schedule": "late",
+      "leveled_total": 436100.0
+    },
+    {
+      "doc_id": "bid_northcote.pdf",
+      "vendor": "Northcote Power Systems (fictional)",
+      "total": 478300,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "included",
+        "spare_parts": "silent"
+      },
+      "prices": {
+        "freight": 11200,
+        "startup_commissioning": 17200,
+        "field_testing": 12000
+      },
+      "issues": {
+        "short_circuit_rating": "deviates",
+        "training_hours": "deviates"
+      },
+      "schedule": "late",
+      "leveled_total": 486400.0
+    }
+  ]
+}

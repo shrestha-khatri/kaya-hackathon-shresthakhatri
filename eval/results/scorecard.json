@@ -1,0 +1,114 @@
+{
+  "packages": 8,
+  "bids": 24,
+  "scope_gaps": {
+    "precision": 1.0,
+    "recall": 0.977,
+    "f1": 0.989,
+    "tp": 43,
+    "fp": 0,
+    "fn": 1
+  },
+  "scope_gap_type_correct": 43,
+  "compliance_issues": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 23,
+    "fp": 0,
+    "fn": 0
+  },
+  "datasheet_conflicts_caught": "6/6",
+  "compliance_decisions": 83,
+  "answered_without_review": 83,
+  "accuracy_when_answered": 1.0,
+  "confident_wrong_answers": 0,
+  "abstention_rate": 0.0,
+  "calibration": [
+    {
+      "band": "0.00-0.50",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.50-0.70",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.70-0.85",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.85-1.00",
+      "n": 83,
+      "accuracy": 1.0
+    }
+  ],
+  "schedule_accuracy": 1.0,
+  "true_cost_within_0.5pct": 1.0,
+  "avg_cost_usd_per_package": 0.045,
+  "avg_seconds_per_package": 221.1,
+  "runs": [
+    {
+      "package": "pkg01",
+      "seconds": 222.8,
+      "cost_usd": 0.0461,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg02",
+      "seconds": 220.8,
+      "cost_usd": 0.0455,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg03",
+      "seconds": 220.9,
+      "cost_usd": 0.0463,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg04",
+      "seconds": 220.3,
+      "cost_usd": 0.045,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg05",
+      "seconds": 220.9,
+      "cost_usd": 0.0434,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg06",
+      "seconds": 220.8,
+      "cost_usd": 0.0456,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg07",
+      "seconds": 221.6,
+      "cost_usd": 0.0458,
+      "llm_calls": 10,
+      "cache_hits": 0
+    },
+    {
+      "package": "pkg08",
+      "seconds": 220.8,
+      "cost_usd": 0.0459,
+      "llm_calls": 10,
+      "cache_hits": 0
+    }
+  ],
+  "errors": [
+    "pkg06 Hartwell Switchgear Co. (fictional): missed scope gap training (silent)"
+  ]
+}

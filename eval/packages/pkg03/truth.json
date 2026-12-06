@@ -1,0 +1,77 @@
+{
+  "package": "pkg03",
+  "spec": {
+    "project": "Project Alpha - Hyperscale Data Center, Building 2",
+    "sccr_ka": 65,
+    "ampacity": 4000,
+    "warranty_months": 24,
+    "training_hours": 8,
+    "need_by": "2027-08-01",
+    "submittal_prep_days": 14,
+    "review_days": 14
+  },
+  "bids": [
+    {
+      "doc_id": "bid_pinecrest.pdf",
+      "vendor": "Pinecrest Power Equipment (fictional)",
+      "total": 409100,
+      "scope": {
+        "freight": "priced",
+        "startup_commissioning": "included",
+        "field_testing": "priced",
+        "training": "silent",
+        "spare_parts": "excluded"
+      },
+      "prices": {
+        "freight": 14800,
+        "field_testing": 12400
+      },
+      "issues": {
+        "short_circuit_rating": "conflict"
+      },
+      "schedule": "late",
+      "leveled_total": 413600.0
+    },
+    {
+      "doc_id": "bid_elmstead.pdf",
+      "vendor": "Elmstead Power Systems (fictional)",
+      "total": 431000,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "priced",
+        "field_testing": "priced",
+        "training": "silent",
+        "spare_parts": "excluded"
+      },
+      "prices": {
+        "startup_commissioning": 15000,
+        "field_testing": 8200
+      },
+      "issues": {
+        "short_circuit_rating": "deviates"
+      },
+      "schedule": "on_time",
+      "leveled_total": 450300.0
+    },
+    {
+      "doc_id": "bid_birchfield.pdf",
+      "vendor": "Birchfield Power Equipment (fictional)",
+      "total": 425200,
+      "scope": {
+        "freight": "excluded",
+        "startup_commissioning": "excluded",
+        "field_testing": "silent",
+        "training": "excluded",
+        "spare_parts": "priced"
+      },
+      "prices": {
+        "spare_parts": 4500
+      },
+      "issues": {
+        "short_circuit_rating": "deviates"
+      },
+      "schedule": "at_risk",
+      "leveled_total": 465300.0
+    }
+  ]
+}
