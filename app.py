@@ -81,7 +81,15 @@ if go:
         spec_p = save([spec_f], tmp)[0]
         bid_p, ds_p = save(bid_fs, tmp), save(ds_fs, tmp)
     with st.status("Running specialists: spec reader -> bid readers -> 3-way compliance -> skeptic -> leveler -> delivery -> award", expanded=False):
-        st.session_state["result"] = evaluate_package(spec_p, bid_p, ds_p, need_by or None, award_date or None, use_skeptic=skeptic)
+        try:
+            st.session_state["result"] = evaluate_package(spec_p, bid_p, ds_p, need_by or None, award_date or None, use_skeptic=skeptic)
+        except Exception as e:
+            saved = ROOT / "examples" / "sample_output" / "result.json"
+            if not (use_sample and saved.exists()):
+                st.error(f"The run failed: {e}")
+                st.stop()
+            st.session_state["result"] = json.loads(saved.read_text(encoding="utf-8"))
+            st.warning("The model service is unavailable right now, so this shows the saved result of the same sample run.")
 
 r = st.session_state.get("result")
 if not r:

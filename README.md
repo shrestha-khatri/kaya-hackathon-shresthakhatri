@@ -109,6 +109,7 @@ datasheets ───────────────────────
 - **Deterministic code** (no AI, so it can't make anything up): quote verification, numeric cross-checks (for example a bid that claims 65 kA while its datasheet says 50 kA → `conflict`), record linking (a datasheet is used only if it names the quoted model or manufacturer), true-cost leveling, delivery dates, clarification templates and the award gate.
 - **Confidence** = base × quote verification (exact 1.0 / relocated 0.95 / fuzzy 0.8 / failed → dropped) × skeptic factor (supported 1.06 / insufficient 0.7 / refuted 0.4), capped at 0.97. Anything below **0.70** goes to human review. The award is recommended only when the leading bid has no unresolved critical item and is clearly ahead on leveled cost.
 - Every model call is logged with model, tokens, seconds and estimated cost, and cached on disk, so re-runs are free and identical.
+- The bundled sample ships with its recorded model answers ([samples/project_alpha_cache/](samples/project_alpha_cache)), so the demo runs in about a second with no API key, and the run log marks those calls as replayed. Your own documents always call the model. Set `BIDPROOF_CACHE=0` to force live calls on the sample too.
 
 ## Models, cost and speed
 

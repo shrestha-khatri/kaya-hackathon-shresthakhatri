@@ -52,6 +52,9 @@ PRICES = {
 }
 
 CACHE_DIR = Path(os.getenv("BIDPROOF_CACHE_DIR", ROOT / ".cache" / "llm"))
+# Read-only answers recorded for the bundled sample package, so the demo replays
+# instantly (and identically) without spending API quota. Any other input calls the model.
+SAMPLE_CACHE_DIR = ROOT / "samples" / "project_alpha_cache"
 USE_CACHE = os.getenv("BIDPROOF_CACHE", "1") != "0"
 
 _log_lock = threading.Lock()
@@ -130,8 +133,9 @@ class LLM:
             json.dumps([self.provider, self.model, system, prompt]).encode()
         ).hexdigest()[:32]
         cache_file = CACHE_DIR / f"{key}.json"
-        if USE_CACHE and cache_file.exists():
-            data = json.loads(cache_file.read_text(encoding="utf-8"))
+        hit = next((f for f in (cache_file, SAMPLE_CACHE_DIR / f"{key}.json") if f.exists()), None)
+        if USE_CACHE and hit:
+            data = json.loads(hit.read_text(encoding="utf-8"))
             self._log(agent, data["model"], data["usage"], data.get("seconds", 0.0), cached=True)
             return data["output"]
 
@@ -170,6 +174,8 @@ class LLM:
                     time.sleep(min(wait, 65))
                     continue
             except (LLMError, json.JSONDecodeError) as e:
+                if "is not set" in str(e):
+                    raise  # missing API key: retrying cannot help
                 last_err = e
             time.sleep(min(2 * (attempt + 1) ** 2, 30))
         raise LLMError(f"{agent}: LLM call failed after retries: {last_err}")
