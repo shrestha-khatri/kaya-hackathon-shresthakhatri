@@ -159,4 +159,4 @@ eval/                benchmark generator, scorer, scorecard
 tests/               unit tests for deterministic logic
 ```
 
-Team: Shrestha Khatri and Anurag Desai (Students division).
+Team: Shrestha Khatri, Anurag Desai and Tanya Menghani (IIT Bombay), Students division.
